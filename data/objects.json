@@ -1,0 +1,988 @@
+[
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+    "qname": "rec:ocd-ww1-propaganda_3387",
+    "title": "LEST WE FORGET [Main]",
+    "shortTitle": "LEST WE FORGET [Main]",
+    "sourceIdentifier": "/08622/IWM_655a",
+    "sourceURI": "https://www.europeana.eu/item/08622/IWM_655a?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "The film shows sailors carrying stretchers with survivors from the sinking through the streets of an Irish village. The formal funeral of those who drowned in the sinking, also in Ireland. A close-up of the 'Lusitania medal' produced in Germany. The film emphasises that the ship was unarmed and sunk without warning.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3387",
+      "qname": "rec:mr_wwi_propaganda_3387",
+      "mediaURL": "https://film.iwmcollections.org.uk/record/678",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Film",
+        "qname": "wwitheme:Film",
+        "label": "Film",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/WorldWarI",
+        "qname": "wwitheme:WorldWarI",
+        "label": "World War I",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0019",
+        "qname": "rec:plc_0019",
+        "label": "British Isles",
+        "externalUri": "http://vocab.getty.edu/tgn/1009896"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0019",
+        "qname": "rec:evt_0019",
+        "label": "Propaganda cinematográfica na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado ao uso do cinema, de filmes ou de registros audiovisuais como meio de comunicação e propaganda no contexto da Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1918",
+        "qname": "rec:ts_1918",
+        "beginDate": "1918",
+        "endDate": "1918"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0011",
+        "qname": "rec:col_0011",
+        "label": "08622_EFG_Imperial_War_Museums"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 1,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0001",
+    "interpretationQname": "rec:cni_0001",
+    "interpretationTitle": "Iniciamos nossa jornada com o objeto \"LEST WE FORGET\" (Para que não esq…",
+    "sequenceLabel": "01 · LEST WE FORGET [Main]"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+    "qname": "rec:ocd-ww1-propaganda_0057",
+    "title": "Les Fêtes de la Victoire",
+    "shortTitle": "Les Fêtes de la Victoire",
+    "sourceIdentifier": "/08604/_filmportal_de_node_1224943",
+    "sourceURI": "https://www.europeana.eu/item/08604/_filmportal_de_node_1224943?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "This French film shows the great victory parade of July 14, 1919 in Paris. In addition to numerous units - including African colonial soldiers - several generals of the French army can be seen at the Arc de Triomphe, namely Philippe Pétain, Noël de Castelnau, Henri Gouraud, Charles Mangin, Pierre-Alexis Ronarc'h. \"Les Fêtes de la Victoire\" was distributed in the 28mm format, which Pathé Frères introduced in France in 1912 and also marketed internationally. Unlike the 35mm nitrocellulose print commonly used for professional screenings, the 28mm material was flame-retardant, allowing such \"safety films\" to be shown without fire precautions, such as in home theaters. Shortly after the end of the war, Pathé Frères stopped marketing 28mm film in favor of other formats for safety films; it was probably not even marketed in Germany due to the First World War. Intertitles: Part 1: TRIBUTE TO THE DEAD 1: THE TRIUMPHANT RETURN, JULY 14, 1919 2: France's first poilu: Marshal PÉTAIN. 3: The winner of the Grand Couronne: General de CASTELNAU. 4: A glorious figure: General GOURAUD. 5: The idol of the black troops: General MANGIN. Part 2: VICTORY CELEBRATIONS 1: The shield of Flanders: Admiral RONARC'H. 2: LE COQ GAULOIS can be proud of his work, and his lively cock-a-doodle-doo salutes VICTORY and PEACE.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/PublicDomainMark10",
+      "qname": "wwirights:PublicDomainMark10",
+      "label": "Public Domain Mark 1.0",
+      "notation": "Public Domain Mark 1.0"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_0057",
+      "qname": "rec:mr_wwi_propaganda_0057",
+      "mediaURL": "https://vimeo.com/660727350",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/PublicDomainMark10",
+        "qname": "wwirights:PublicDomainMark10",
+        "label": "Public Domain Mark 1.0",
+        "notation": "Public Domain Mark 1.0"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/WorldWar19141918",
+        "qname": "wwitheme:WorldWar19141918",
+        "label": "World War, 1914-1918",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/ShortSubjects",
+        "qname": "wwitheme:ShortSubjects",
+        "label": "Short subjects",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0036",
+        "qname": "rec:plc_0036",
+        "label": "Eurozone",
+        "externalUri": "http://vocab.getty.edu/tgn/7033130"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0019",
+        "qname": "rec:evt_0019",
+        "label": "Propaganda cinematográfica na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado ao uso do cinema, de filmes ou de registros audiovisuais como meio de comunicação e propaganda no contexto da Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1919",
+        "qname": "rec:ts_1919",
+        "beginDate": "1919",
+        "endDate": "1919"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0004",
+        "qname": "rec:col_0004",
+        "label": "08604_Deutsches_Filminstitut"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 2,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0002",
+    "interpretationQname": "rec:cni_0002",
+    "interpretationTitle": "O segundo objeto deste Trajeto Narrativo Temático nos leva até a França…",
+    "sequenceLabel": "02 · Les Fêtes de la Victoire"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+    "qname": "rec:ocd-ww1-propaganda_3308",
+    "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]",
+    "shortTitle": "the WORLD'S GREATEST STORY - EPISODE 1 [M…",
+    "sourceIdentifier": "/08622/IWM_420_01_2",
+    "sourceURI": "https://www.europeana.eu/item/08622/IWM_420_01_2?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "(Reel 1) The series uses dramatised symbols to cover gaps in its actuality material. It opens, as do all the episodes, with a brief scene of an actress portraying 'Justice', blindfold with scales and sword. Next a mailed fist crumpling a treaty. A news placard announcing the war fades to a second actress portraying 'War' with two huge dogs. In an acted scene a middle-class family receives news of the outbreak while seated at breakfast. As the daughter consoles the mother, the father encourages the two sons to join the fight. Telephonists transmit the mobilisation order. At sea is HMS Princess Royal. 1st Battle Cruiser Squadron is at anchor at Rosyth. British troops disembark in France in August 1914 (note what appears to be a 13-pounder 9cwt A anti-aircraft gun, introduced 1918). Infantry, Cavalry, Artillery and Transport disembark. More transport ships are escorted by destroyers across the English Channel. The battle cruiser squadron at sea. The 'family' says its farewells as 'War' smiles slowly. (Reel 2) The Guards Division (?) marches \"singing Tipperary\", contrasted with dead soldiers. HMS King Edward fires a broadside. The submarine E23 on patrol. Members of the Chinese Labour Corps unload stockpiles of supplies and shells in a railyard. A troop of Royal Horse Artillery practises high-speed manoeuvres. A squadron of 18th Hussars (?) on patrol. A 4.5-inch howitzer fires from cover. \"And so began the thunder of the guns which did not cease for four and a half years.\" The episode ends with a brief trailer for next week's episode.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3308",
+      "qname": "rec:mr_wwi_propaganda_3308",
+      "mediaURL": "https://film.iwmcollections.org.uk/record/29774",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/WorldWar19141918France",
+        "qname": "wwitheme:WorldWar19141918France",
+        "label": "World War, 1914-1918 -- France",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Film",
+        "qname": "wwitheme:Film",
+        "label": "Film",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0034",
+        "qname": "rec:plc_0034",
+        "label": "English Channel",
+        "externalUri": "http://vocab.getty.edu/tgn/7005239"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0019",
+        "qname": "rec:evt_0019",
+        "label": "Propaganda cinematográfica na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado ao uso do cinema, de filmes ou de registros audiovisuais como meio de comunicação e propaganda no contexto da Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1919",
+        "qname": "rec:ts_1919",
+        "beginDate": "1919",
+        "endDate": "1919"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0011",
+        "qname": "rec:col_0011",
+        "label": "08622_EFG_Imperial_War_Museums"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 3,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0003",
+    "interpretationQname": "rec:cni_0003",
+    "interpretationTitle": "Ainda em 1919, mas agora na Grã-Bretanha, a série \"The World’s Greatest…",
+    "sequenceLabel": "03 · the WORLD'S GREATEST STORY - EPISODE 1 [M…"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+    "qname": "rec:ocd-ww1-propaganda_2663",
+    "title": "Datorie si sacrificiu",
+    "shortTitle": "Datorie si sacrificiu",
+    "sourceIdentifier": "/08630/1037479000000275131",
+    "sourceURI": "https://www.europeana.eu/item/08630/1037479000000275131?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "In 1916, around Easter, in a Romanian village near the Siret river, two young men, Ion Strajeru and Ilie Paduraru, love the same girl, Ileana, the daughter of the local mayor. Ileana loves Ion, the most handsome and vigorous man in the village, and is engaged with him, so she rejects Ilie. At sunset, the coward and mean Ilie follows Ileana secretly and forces her to kiss him, but the girl is saved by the brave and honest Ion, who beats up the aggressor. Ilie swears revenge. As the war broke out, men in the village are drafted in the army. Ion and Ilie end up in the same infantry regiment. In November, their village is occupied by the enemy forces. Ion fulfils his duty to the country and, during a reconnaissance mission in June, he sacrifices his life in order to save his commanding officer. He is wounded, but Ilie, who is obsessed with the mayor’s daughter and believes Ion is dead, deserts from the army and tries to return to his village and seduce Ileana. Ilie is shot dead by the enemy while trying to desert. Thanks to Ion’s courage and to the information supplied by him, the regiment attacks during the night and in the morning the enemy is forced to flee from the village.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2663",
+      "qname": "rec:mr_wwi_propaganda_2663",
+      "mediaURL": "https://vimeo.com/551385578",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/FeatureFilms",
+        "qname": "wwitheme:FeatureFilms",
+        "label": "Feature films",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/AutonomyAndIndependenceMovements",
+        "qname": "wwitheme:AutonomyAndIndependenceMovements",
+        "label": "Autonomy and independence movements",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/WorldWar19141918",
+        "qname": "wwitheme:WorldWar19141918",
+        "label": "World War, 1914-1918",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [
+      {
+        "iri": "https://example.org/tnt/resource/ag_0303",
+        "qname": "rec:ag_0303",
+        "label": "Ion Sahighian",
+        "role": "Diretor associado ao filme."
+      }
+    ],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0043",
+        "qname": "rec:plc_0043",
+        "label": "Germany",
+        "externalUri": "http://vocab.getty.edu/tgn/7000084"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0017",
+        "qname": "rec:evt_0017",
+        "label": "Nacionalismos e independências na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a nacionalismos, reivindicações de autonomia, movimentos de independência, formação nacional ou reordenamentos políticos relacionados à Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1925",
+        "qname": "rec:ts_1925",
+        "beginDate": "1925",
+        "endDate": "1925"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0014",
+        "qname": "rec:col_0014",
+        "label": "08630_EFG_Arhiva_Nationala_de_Filme"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 4,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0004",
+    "interpretationQname": "rec:cni_0004",
+    "interpretationTitle": "Seis anos se passaram e agora chegamos a 1925. \"Datorie si sacrificiu\"…",
+    "sequenceLabel": "04 · Datorie si sacrificiu"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+    "qname": "rec:ocd-ww1-propaganda_2524",
+    "title": "Blockade... und U-Boot-Krieg",
+    "shortTitle": "Blockade... und U-Boot-Krieg",
+    "sourceIdentifier": "/08614/cat7994",
+    "sourceURI": "https://www.europeana.eu/item/08614/cat7994?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "Propagandafilm 'opgedragen aan de helden van de zeeoorlog'. De film is samengesteld uit oorspronkelijk Engels en Duits filmmateriaal uit de Eerste Wereldoorlog en nagespeelde studio-opnamen.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyrightEUOrphanWork",
+      "qname": "wwirights:InCopyrightEUOrphanWork",
+      "label": "In Copyright – EU Orphan Work",
+      "notation": "In Copyright – EU Orphan Work"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+      "qname": "rec:mr_wwi_propaganda_2524",
+      "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyrightEUOrphanWork",
+        "qname": "wwirights:InCopyrightEUOrphanWork",
+        "label": "In Copyright – EU Orphan Work",
+        "notation": "In Copyright – EU Orphan Work"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Film",
+        "qname": "wwitheme:Film",
+        "label": "Film",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/WorldWarI",
+        "qname": "wwitheme:WorldWarI",
+        "label": "World War I",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0043",
+        "qname": "rec:plc_0043",
+        "label": "Germany",
+        "externalUri": "http://vocab.getty.edu/tgn/7000084"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0012",
+        "qname": "rec:evt_0012",
+        "label": "Guerra naval na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a operações marítimas, frotas, navios, batalhas navais ou imaginários da guerra naval durante a Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1929",
+        "qname": "rec:ts_1929",
+        "beginDate": "1929",
+        "endDate": "1929"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0008",
+        "qname": "rec:col_0008",
+        "label": "08614_EFG_eye_Film_Instituut"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 5,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0005",
+    "interpretationQname": "rec:cni_0005",
+    "interpretationTitle": "É hora de sairmos da guerra terrestre e partirmos para o alto mar com \"…",
+    "sequenceLabel": "05 · Blockade... und U-Boot-Krieg"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+    "qname": "rec:ocd-ww1-propaganda_2532",
+    "title": "Inhuldiging van standbeeld gn. Jacques",
+    "shortTitle": "Inhuldiging van standbeeld gn. Jacques",
+    "sourceIdentifier": "/08623/12994",
+    "sourceURI": "https://www.europeana.eu/item/08623/12994?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "News report with bilingual intertitles - exceptionally for Clemens De Landtsheer - on the inauguration of the statue of Jacques De Dixmude at the main square in Dismuide.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2532",
+      "qname": "rec:mr_wwi_propaganda_2532",
+      "mediaURL": "https://vimeo.com/211454376",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/WorldWar19141918Monuments",
+        "qname": "wwitheme:WorldWar19141918Monuments",
+        "label": "World War, 1914-1918 -- Monuments",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Nationalism",
+        "qname": "wwitheme:Nationalism",
+        "label": "Nationalism",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [
+      {
+        "iri": "https://example.org/tnt/resource/ag_0093",
+        "qname": "rec:ag_0093",
+        "label": "Clemens De Landtsheer",
+        "role": "Diretor associado ao filme."
+      }
+    ],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0012",
+        "qname": "rec:plc_0012",
+        "label": "Belgium",
+        "externalUri": "http://vocab.getty.edu/tgn/1000063"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0017",
+        "qname": "rec:evt_0017",
+        "label": "Nacionalismos e independências na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a nacionalismos, reivindicações de autonomia, movimentos de independência, formação nacional ou reordenamentos políticos relacionados à Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1930",
+        "qname": "rec:ts_1930",
+        "beginDate": "1930",
+        "endDate": "1930"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0012",
+        "qname": "rec:col_0012",
+        "label": "08623_EFG_Cinematheque_Royale_Belgique"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 6,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0006",
+    "interpretationQname": "rec:cni_0006",
+    "interpretationTitle": "O sexto objeto deste Trajeto Narrativo Temático difere de seus antecess…",
+    "sequenceLabel": "06 · Inhuldiging van standbeeld gn. Jacques"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+    "qname": "rec:ocd-ww1-propaganda_2664",
+    "title": "Ecaterina Teodoroiu",
+    "shortTitle": "Ecaterina Teodoroiu",
+    "sourceIdentifier": "/08630/1037479000000275144",
+    "sourceURI": "https://www.europeana.eu/item/08630/1037479000000275144?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "In World War I, Romania is still neutral. In Bucharest, people demonstrate for entering the war alongside the Entante and freeing the Romanians from Transylvania. Mares, the leader of the Students’ Committee and an ardent nationalist, is one of the most vocal protestors. Nadia is a spy working for the Central Powers, therefore the enemies of Romania. She seduces Mares and asks him to think more about the Romanians in Bessarabia, who are also suffering. Mares writes to his childhood friends, Nicolae and Ecaterina Teodoroiu from the village Vadeni (Gorj county). Brother and sister read his letter and are worried, as Mares speaks about the influence Nadia has upon him. Nicolae asks him to come to Vadeni and rest his mind. Mares listens to the invitation. In Vadeni, the three friends live happily for a few days, recalling their childhood. But the war breaks out. Mares and Nicolae are drafted into the army. Ecaterina becomes a girl scout. In a hospital, she finds out from a wounded man that her brother has died heroically on the front and that Mares is injured. She goes to the front line and insists on being allowed to look for her brother. An officer is impressed by her courage and agrees. Ecaterina finds Nicolae dead on the battle field and takes his place, fighting for her country. She is wounded. In the hospital, Queen Marie gives her a medal and promotes her to sub-lieutenant. Nadia becomes a nurse to follow her target. She steals an important document from Mares, who is desperately in love with her, and sends it to the enemy with a pigeon. Mares is sent in a dangerous reconnaissance mission. Nadia, who really loves Mares, warns him and confesses to him she’s a spy. She is shot by a stray bullet and dies in her lover’s arms. The Romanian army is forced to retreat, after a heroic resistance. The village of Somanesti (Gorj county) is evacuated. The civil population in the town of Targu Jiu, made up of women, children and old men, defends the bridge together with only an officer and 14 soldiers. Another officer fights with his men at the railway station in Carbunesti, so that the trains full of ammunition can leave and reach the Romanian troops.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2664",
+      "qname": "rec:mr_wwi_propaganda_2664",
+      "mediaURL": "https://vimeo.com/551392448",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/FeatureFilms",
+        "qname": "wwitheme:FeatureFilms",
+        "label": "Feature films",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Nationalism",
+        "qname": "wwitheme:Nationalism",
+        "label": "Nationalism",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Film",
+        "qname": "wwitheme:Film",
+        "label": "Film",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0043",
+        "qname": "rec:plc_0043",
+        "label": "Germany",
+        "externalUri": "http://vocab.getty.edu/tgn/7000084"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0017",
+        "qname": "rec:evt_0017",
+        "label": "Nacionalismos e independências na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a nacionalismos, reivindicações de autonomia, movimentos de independência, formação nacional ou reordenamentos políticos relacionados à Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1931",
+        "qname": "rec:ts_1931",
+        "beginDate": "1931",
+        "endDate": "1931"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0014",
+        "qname": "rec:col_0014",
+        "label": "08630_EFG_Arhiva_Nationala_de_Filme"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 7,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0007",
+    "interpretationQname": "rec:cni_0007",
+    "interpretationTitle": "Seguindo na linha de homenagens, voltamos à Romênia, agora em 1931, par…",
+    "sequenceLabel": "07 · Ecaterina Teodoroiu"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+    "qname": "rec:ocd-ww1-propaganda_2585",
+    "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN",
+    "shortTitle": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUID…",
+    "sourceIdentifier": "/08623/13076",
+    "sourceURI": "https://www.europeana.eu/item/08623/13076?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "News item about the 13th Yser pilgrimage.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2585",
+      "qname": "rec:mr_wwi_propaganda_2585",
+      "mediaURL": "https://vimeo.com/209358961",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/WorldWar19141918Monuments",
+        "qname": "wwitheme:WorldWar19141918Monuments",
+        "label": "World War, 1914-1918 -- Monuments",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Nationalism",
+        "qname": "wwitheme:Nationalism",
+        "label": "Nationalism",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0017",
+        "qname": "rec:evt_0017",
+        "label": "Nacionalismos e independências na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a nacionalismos, reivindicações de autonomia, movimentos de independência, formação nacional ou reordenamentos políticos relacionados à Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1932",
+        "qname": "rec:ts_1932",
+        "beginDate": "1932",
+        "endDate": "1932"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0012",
+        "qname": "rec:col_0012",
+        "label": "08623_EFG_Cinematheque_Royale_Belgique"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 8,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0008",
+    "interpretationQname": "rec:cni_0008",
+    "interpretationTitle": "De volta à Bélgica, o filme \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDE…",
+    "sequenceLabel": "08 · PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUID…"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+    "qname": "rec:ocd-ww1-propaganda_3262",
+    "title": "WITH OUR BOYS IN FRANCE [Main]",
+    "shortTitle": "WITH OUR BOYS IN FRANCE [Main]",
+    "sourceIdentifier": "/08622/IWM_1079",
+    "sourceURI": "https://www.europeana.eu/item/08622/IWM_1079?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "(Reel 1) The film opens with unrelated scenes of the Western Front, mainly the Marne and Château-Thierry areas. Then Theodore Roosevelt beside the grave of his son Quentin. Behind-the-lines scenes of the Western Front, including US soldiers with captured German flame-throwers, and the Signal Corps. General Gérard, commanding French Eighth Army, decorates the US aviators, Captain Peterson, Lieutenant Eddie Rickenbacker and Lieutenant J A Meissner, while Major-General C R Edwards and his staff of 26th (not 20th) Division, and men of 94th Pursuit Squadron watch. Men of 305th Military Police groom their horses among \"bomb-proof\" sandbags. A salvage dump. A \"German tank\" (in fact a French Saint Chamond). A doctor takes a letter for a wounded soldier. Josephus Daniels, Secretary of the Navy, watches the passing out of the Class of 1918 from Annapolis Naval Academy. Back in France a M1918 tank demonstrates pushing over walls. A gas sentry and gas casualties at a first-aid post. Resting soldiers wash their clothes and hunt for lice. US Colored Troops (\"these bronze warriors\") sing to a banjo. An observation post of 'E' Company, 167th Infantry, in a wood - nearby another man of 42nd Division releases a carrier pigeon. Major-General A Cronkite and Brigadier-General E Babbit of 80th (Blue Ridge) Division meet in a trench. A machine gun post. Pits for 75mm guns (\"heavy artillery\"). Salvation Army girls hand out coffee and doughnuts in a trench. A sniper's post. An aerial view of training trenches (claimed as an attack). Josephus Daniels and Secretary of War Newton D Baker watch 6th Battle Squadron, led by USS New York, return to New York harbour in 1919. The Navy parades down 5th Avenue. A ship's bell at Pier 'A' in memory of the dead. Troopships, including the converted cruiser USS North Carolina, bring the troops home. At Great Lakes, Illinois, the end of flour rationing is celebrated by pie-eating. In Washington, Baker decorates Lieutenant-General March, his Chief of Staff, with the DSC. In San Francisco, Admiral Fullam and men of the Pacific Fleet open an \"Exposition\" of war trophies. A view of Amerongen, Holland, home of the ex-Kaiser. In New York 5,000 convalescent soldiers get a free matinee. Secretary of Commerce Wilson appeals for employment for veterans. Surplus Army mules and horses are sold at Camp Devens, and surplus DH9 aircraft in Washington. The Japanese delegate to Versailles, Baron Makino, calls in Washington. In 1916 President Wilson casts his vote in Princeton, looking over the college. In Philadelphia Mrs Wilson launches SS Quistconck, the first prefabricated ship (notice Franklin D Roosevelt, Assistant Secretary of the Navy). Wilson sails on the SS George Washington for Versailles, passing the troopship SS Lapland. The battleship USS Pennsylvania and Newport News Class destroyers act as escort. (Reel 2) The winter and spring of 1916 in New England, showing the grain harvest. A gymkhana for the Canadian and British Red Cross in Westbury, New York. The British steamer SS Harpathian in a US port. A US fast patrol boat, SC154, on anti-submarine patrol finds a submarine (acted). The Navy guards the San Francisco Golden Gate. Members of the Foreign Press Section of the Creel Publicity Bureau leave New York for Europe. Portrait shot of Charles S Hart, Director of the Division of Films. In Washington, Charles S Creel, Chairman of the Committee on Public Information, presents Italian journalists to President Wilson. In Chicago Mme Galli-Curci and other Italian opera singers auction apples for charity. Ex-Ambassador Gerard opens a YMCA hut in Bryant Park, New York, with help from Ethel Barrymore. Other women take to war charities: in Venice, California, bathing girls with elephants sell War Savings Stamps; society women in Washington make bandages. War orphans are given old clothes. Women pose in \"living posters\". Madame Schumann-Hemck sings outside the Treasury Building. In Chicago an old woman has made an Allies-flag blanket for General Pershing's birthday. In Dunlap, California, Mono Indians learn Red Cross work. In Denver there is a Red Cross sale of calves. (At this point the film becomes silent) Women learn to plough, and in Chicago collect food for French refugees. A mobile kitchen in Boston. Irrigation in the San Joaquin Valley, California. More grain harvest, and women picking grapes in Florin, California. In New York Governor Whitman on Wall Street, with Mme Gill, encourages war loans. Convalescent Italian troops tour New York. In Chicago the Armenian national flag is raised for the first time. An artist paints war scenes for passers-by. Fund raising in Chicago. Women gas-mask makers go to the theatre in New York. In Oakland, California, the Carpenters' Union builds an Army clubhouse for nothing. Shipbuilders give demonstration boxing matches at lunchtime. In Chicago, Industrial Workers of the World leader \"Big Bill\" Haywood and one hundred others get 20 years hard labour and 10,000 dollars each in fines. A new Navy shipyard is opened in Oakland. In New York shipyard a ship is named after \"the Lambs\", the actors' club, for charity work. Marine Cadets in Alameda, California, at a flag-raising. Girls from Charleston Navy Yard learn rifle and pistol shooting. Marine Officer Cadets from Quantico pass out, march past the Potomac, and make a charge with mounted officers. Secretary Baker and General March open a Salvation Army hostel at Camp Dix, New Jersey, aided by Commander Evangeline Booth. Governor Richard I Manning of South Carolina is shown with his family at home in Columbia. The motion picture industry war effort. In Los Angeles, mock-ups of British tanks are used to encourage war donations: D W Griffith and Mary Pickford speak from the tops of the tanks. In Van Courtlandt Park, New York, cameras film a battle scene. In Los Angeles, Griffith, on-set with Lillian Gish and his crew, receives the Chevron of Honor for his war savings efforts. Madame Petrova, the actress, sells war savings stamps in Saint Paul, Minnesota. In Oakland Mary Pickford welcomes returning troops. The celebrations for 4th July 1918 in Paris, France. French soldiers lead the way followed by US troops (note the French official cine-cameraman). The procession enters the Place de la Concorde. President Poincaré rides with Marshal Foch in a carriage down the Avenue Président Wilson.",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3262",
+      "qname": "rec:mr_wwi_propaganda_3262",
+      "mediaURL": "https://film.iwmcollections.org.uk/record/2358",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/NewtonDiehlBaker",
+        "qname": "wwitheme:NewtonDiehlBaker",
+        "label": "Newton Diehl Baker",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/WorldWar19141918UnitedStates",
+        "qname": "wwitheme:WorldWar19141918UnitedStates",
+        "label": "World War, 1914-1918 -- United States",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0037",
+        "qname": "rec:plc_0037",
+        "label": "Fifth Avenue",
+        "externalUri": null
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0019",
+        "qname": "rec:evt_0019",
+        "label": "Propaganda cinematográfica na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado ao uso do cinema, de filmes ou de registros audiovisuais como meio de comunicação e propaganda no contexto da Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1933",
+        "qname": "rec:ts_1933",
+        "beginDate": "1933",
+        "endDate": "1933"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0011",
+        "qname": "rec:col_0011",
+        "label": "08622_EFG_Imperial_War_Museums"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 9,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0009",
+    "interpretationQname": "rec:cni_0009",
+    "interpretationTitle": "Em 1933, o filme \"WITH OUR BOYS IN FRANCE\" (Com nossos rapazes na Franç…",
+    "sequenceLabel": "09 · WITH OUR BOYS IN FRANCE [Main]"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+    "qname": "rec:ocd-ww1-propaganda_3348",
+    "title": "the FIRST WORLD WAR [Main]",
+    "shortTitle": "the FIRST WORLD WAR [Main]",
+    "sourceIdentifier": "/08622/IWM_484",
+    "sourceURI": "https://www.europeana.eu/item/08622/IWM_484?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "I. The build-up to war from the earliest days of film record, showing the various crowned heads of Europe.II. The Balkan wars of 1912, the development of Germany's Navy, and the inauguration of President Woodrow Wilson.III. The assassination of Archduke Franz Ferdinand and the outbreak of war.IV. The war at sea, showing the various naval personalities, the Battle of Jutland (faked) and the sinking of the Austro-Hungarian ship Szent Istvan (or Sankt Stefan)V. The war in the air, showing the aces of both sides and a Zeppelin raid on London (faked).VI. The war under the sea, Germany's use of unrestricted submarine warfare leads to Wilson declaring war, and the despatch of American land and naval forces to Europe.VII. The build-up of the American forces in Europe by convoy across the Atlantic, fighting off submarine attacks (faked).VIII. The last film of the Tsar and his family before the Russian Revolution, followed by the appearance of new leaders such as Kerensky, Trotsky and Lenin.IX. The appointment of Foch as Generalissimo of the Allied armies as a consequence of the German offensive of March 1918. The arrival of substantial American forces.X. The German offensive of March-June 1918 leading to the Allied counter-offensive of July-November 1918, shown as a mixture of small fights by soldiers of all nationalities.XI. The Armistice, with peace established, but the growing threat of war as militarism and aggression increases up to the present day (1934).",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3348",
+      "qname": "rec:mr_wwi_propaganda_3348",
+      "mediaURL": "https://film.iwmcollections.org.uk/r/1391",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/RedArmy",
+        "qname": "wwitheme:RedArmy",
+        "label": "Red Army",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/ChiefRabbiOfJerusalem",
+        "qname": "wwitheme:ChiefRabbiOfJerusalem",
+        "label": "Chief Rabbi of Jerusalem",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/MotionPicturesVisualWorks",
+        "qname": "wwitheme:MotionPicturesVisualWorks",
+        "label": "Motion pictures (visual works)",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0049",
+        "qname": "rec:plc_0049",
+        "label": "Jutland",
+        "externalUri": "http://vocab.getty.edu/tgn/7004195"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0012",
+        "qname": "rec:evt_0012",
+        "label": "Guerra naval na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a operações marítimas, frotas, navios, batalhas navais ou imaginários da guerra naval durante a Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1934",
+        "qname": "rec:ts_1934",
+        "beginDate": "1934",
+        "endDate": "1934"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0011",
+        "qname": "rec:col_0011",
+        "label": "08622_EFG_Imperial_War_Museums"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 10,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0010",
+    "interpretationQname": "rec:cni_0010",
+    "interpretationTitle": "O penúltimo objeto deste Trajeto Narrativo Temático é uma retrospectiva…",
+    "sequenceLabel": "10 · the FIRST WORLD WAR [Main]"
+  },
+  {
+    "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+    "qname": "rec:ocd-ww1-propaganda_2561",
+    "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA",
+    "shortTitle": "INDEPENDENCIA (sic) TXECOSLOVACA, LA",
+    "sourceIdentifier": "/08641/1037479000000476499",
+    "sourceURI": "https://www.europeana.eu/item/08641/1037479000000476499?utm_source=api&utm_medium=api&utm_campaign=wavillex",
+    "description": "Laya Films news report produced during the Spanish Civil War. Divided into two parts, the first shows a parade commemorating the victory of the Czech army against the central powers during a First World War battle. The narrator points out that the parade coincides with the Nazi occupation of Austria (March 1938). In the second part, the narrator reads a speech made by Government of Catalonia President, Lluís Companys, while, on screen, we are shown an image of a stone medallion depicting St. George fighting the dragon: \"Who are you? I am a Catalan in an unshakeable and invincible fortress of love for, and defence of my country. I fight against those who invade my homeland. I fight before the world and infinite space, for the name and the existence of Catalonia; I want to earn and be worthy of the peace I hold dear. I would not be able to live without freedom. Long live Catalonia!\"",
+    "rightsStatus": {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "notation": "In Copyright"
+    },
+    "mediaRealization": {
+      "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2561",
+      "qname": "rec:mr_wwi_propaganda_2561",
+      "mediaURL": "https://vimeo.com/168035455",
+      "rightsStatementLiteral": null,
+      "accessLevel": null,
+      "providedBy": [],
+      "rightsStatus": {
+        "iri": "https://example.org/tnt/rights/InCopyright",
+        "qname": "wwirights:InCopyright",
+        "label": "In Copyright",
+        "notation": "In Copyright"
+      }
+    },
+    "themes": [
+      {
+        "iri": "https://example.org/tnt/themes/Film",
+        "qname": "wwitheme:Film",
+        "label": "Film",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/Newsreel",
+        "qname": "wwitheme:Newsreel",
+        "label": "Newsreel",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      },
+      {
+        "iri": "https://example.org/tnt/themes/SpanishCivilWar",
+        "qname": "wwitheme:SpanishCivilWar",
+        "label": "Spanish Civil War",
+        "scheme": "https://example.org/tnt/themes/WWIThemeScheme"
+      }
+    ],
+    "createdBy": [],
+    "places": [
+      {
+        "iri": "https://example.org/tnt/resource/plc_0024",
+        "qname": "rec:plc_0024",
+        "label": "Catalonia",
+        "externalUri": "http://vocab.getty.edu/tgn/7030216"
+      }
+    ],
+    "events": [
+      {
+        "iri": "https://example.org/tnt/resource/evt_0017",
+        "qname": "rec:evt_0017",
+        "label": "Nacionalismos e independências na Primeira Guerra Mundial",
+        "description": "Objeto cultural associado a nacionalismos, reivindicações de autonomia, movimentos de independência, formação nacional ou reordenamentos políticos relacionados à Primeira Guerra Mundial."
+      }
+    ],
+    "timeSpans": [
+      {
+        "iri": "https://example.org/tnt/resource/ts_1938",
+        "qname": "rec:ts_1938",
+        "beginDate": "1938",
+        "endDate": "1938"
+      }
+    ],
+    "collections": [
+      {
+        "iri": "https://example.org/tnt/resource/col_0016",
+        "qname": "rec:col_0016",
+        "label": "08641_EFG_FDC"
+      }
+    ],
+    "types": [
+      "tnt:CulturalObject"
+    ],
+    "narrativeOrder": 11,
+    "interpretationIri": "https://example.org/tnt/resource/cni_0011",
+    "interpretationQname": "rec:cni_0011",
+    "interpretationTitle": "O último objeto deste Trajeto Narrativo Temático é datado de 1938, apen…",
+    "sequenceLabel": "11 · INDEPENDENCIA (sic) TXECOSLOVACA, LA"
+  }
+]

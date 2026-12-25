@@ -1,0 +1,159 @@
+{
+  "iri": "https://example.org/tnt/articulations/TNTArticulationScheme",
+  "qname": "tntarticulation:TNTArticulationScheme",
+  "label": "Vocabulário de articulações narrativo-curatoriais",
+  "concepts": [
+    {
+      "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+      "qname": "tntarticulation:ChronologicalSequence",
+      "label": "Chronological Sequence",
+      "altLabel": "Sequência cronológica",
+      "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+      "qname": "tntarticulation:ContextualComplementation",
+      "label": "Contextual Complementation",
+      "altLabel": "Complementação contextual",
+      "definition": "Articulação entre objetos culturais que a curadoria aproxima por referências compartilhadas ou contribuições interpretativas que ampliam sua contextualização e compreensão.",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/SharedLocation",
+      "qname": "tntarticulation:SharedLocation",
+      "label": "Shared Location",
+      "altLabel": "Localização compartilhada",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona por seus vínculos com um lugar ou espaço geográfico comum.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+          "qname": "tntarticulation:ContextualComplementation",
+          "label": "Contextual Complementation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/SharedTheme",
+      "qname": "tntarticulation:SharedTheme",
+      "label": "Shared Theme",
+      "altLabel": "Temática compartilhada",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona por abordarem uma temática comum.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+          "qname": "tntarticulation:ContextualComplementation",
+          "label": "Contextual Complementation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/SharedNarrative",
+      "qname": "tntarticulation:SharedNarrative",
+      "label": "Shared Narrative",
+      "altLabel": "Narrativa compartilhada",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona por abordarem uma mesma história ou enredo, ainda que por diferentes versões ou adaptações.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+          "qname": "tntarticulation:ContextualComplementation",
+          "label": "Contextual Complementation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/AlternativePerspective",
+      "qname": "tntarticulation:AlternativePerspective",
+      "label": "Alternative Perspective",
+      "altLabel": "Perspectiva alternativa",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona por apresentarem diferentes perspectivas sobre um contexto compartilhado.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+          "qname": "tntarticulation:ContextualComplementation",
+          "label": "Contextual Complementation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/ContentDeepening",
+      "qname": "tntarticulation:ContentDeepening",
+      "label": "Content Deepening",
+      "altLabel": "Aprofundamento de conteúdo",
+      "definition": "Articulação entre objetos culturais em que a interpretação de um objeto desenvolve com maior detalhe um conteúdo abordado na interpretação do outro.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+          "qname": "tntarticulation:ContextualComplementation",
+          "label": "Contextual Complementation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/Exemplification",
+      "qname": "tntarticulation:Exemplification",
+      "label": "Exemplification",
+      "altLabel": "Exemplificação",
+      "definition": "Articulação entre objetos culturais em que a interpretação de um objeto apresenta um caso concreto de uma questão mais geral abordada na interpretação do outro.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+          "qname": "tntarticulation:ContextualComplementation",
+          "label": "Contextual Complementation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+      "qname": "tntarticulation:HistoricalArticulation",
+      "label": "Historical Articulation",
+      "altLabel": "Articulação histórica",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona pela retomada ou pelo desdobramento de acontecimentos e processos históricos.",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/HistoricalRecapitulation",
+      "qname": "tntarticulation:HistoricalRecapitulation",
+      "label": "Historical Recapitulation",
+      "altLabel": "Recapitulação histórica",
+      "definition": "Articulação entre objetos culturais em que a interpretação de um objeto retoma e reúne acontecimentos ou contextos abordados na interpretação do outro.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+          "qname": "tntarticulation:HistoricalArticulation",
+          "label": "Historical Articulation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/HistoricalContinuity",
+      "qname": "tntarticulation:HistoricalContinuity",
+      "label": "Historical Continuity",
+      "altLabel": "Continuidade histórica",
+      "definition": "Articulação entre objetos culturais em que a curadoria relaciona acontecimentos ou processos de momentos distintos como desdobramentos históricos.",
+      "broader": [
+        {
+          "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+          "qname": "tntarticulation:HistoricalArticulation",
+          "label": "Historical Articulation"
+        }
+      ]
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+      "qname": "tntarticulation:SharedContentRepresentation",
+      "label": "Shared Content Representation",
+      "altLabel": "Representação de conteúdo compartilhado",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/articulations/SharedCinematicFormat",
+      "qname": "tntarticulation:SharedCinematicFormat",
+      "label": "Shared Cinematic Format",
+      "altLabel": "Formato cinematográfico compartilhado",
+      "definition": "Articulação entre objetos culturais que a curadoria relaciona por compartilharem um formato cinematográfico.",
+      "broader": []
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "nodes": [
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "label": "01 · LEST WE FORGET [Main]",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_3387",
+        "order": 1,
+        "title": "LEST WE FORGET [Main]",
+        "shortTitle": "LEST WE FORGET [Main]"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "label": "02 · Les Fêtes de la Victoire",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_0057",
+        "order": 2,
+        "title": "Les Fêtes de la Victoire",
+        "shortTitle": "Les Fêtes de la Victoire"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "label": "03 · the WORLD'S GREATEST STORY - EPISODE 1 [M…",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "order": 3,
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]",
+        "shortTitle": "the WORLD'S GREATEST STORY - EPISODE 1 [M…"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "label": "04 · Datorie si sacrificiu",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "order": 4,
+        "title": "Datorie si sacrificiu",
+        "shortTitle": "Datorie si sacrificiu"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "05 · Blockade... und U-Boot-Krieg",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "order": 5,
+        "title": "Blockade... und U-Boot-Krieg",
+        "shortTitle": "Blockade... und U-Boot-Krieg"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "label": "06 · Inhuldiging van standbeeld gn. Jacques",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "order": 6,
+        "title": "Inhuldiging van standbeeld gn. Jacques",
+        "shortTitle": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "label": "07 · Ecaterina Teodoroiu",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "order": 7,
+        "title": "Ecaterina Teodoroiu",
+        "shortTitle": "Ecaterina Teodoroiu"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "label": "08 · PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUID…",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "order": 8,
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN",
+        "shortTitle": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUID…"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "09 · WITH OUR BOYS IN FRANCE [Main]",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "order": 9,
+        "title": "WITH OUR BOYS IN FRANCE [Main]",
+        "shortTitle": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "10 · the FIRST WORLD WAR [Main]",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "order": 10,
+        "title": "the FIRST WORLD WAR [Main]",
+        "shortTitle": "the FIRST WORLD WAR [Main]"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "label": "11 · INDEPENDENCIA (sic) TXECOSLOVACA, LA",
+        "kind": "object",
+        "qname": "rec:ocd-ww1-propaganda_2561",
+        "order": 11,
+        "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA",
+        "shortTitle": "INDEPENDENCIA (sic) TXECOSLOVACA, LA"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0012",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Perspectiva alternativa",
+        "type": "tntarticulation:AlternativePerspective",
+        "typeLabel": "Perspectiva alternativa",
+        "rationale": "As interpretações de \"LEST WE FORGET\" e \"Blockade... und U-Boot-Krieg\" articulam perspectivas alternativas por evidenciarem diferentes enquadramentos da guerra naval e submarina. \"LEST WE FORGET\" apresenta o sofrimento das vítimas do Lusitania e condena o ataque alemão; \"Blockade... und U-Boot-Krieg\" apresenta a atuação submarina alemã como reação ao bloqueio britânico. A aproximação permite examinar como os filmes constroem memórias distintas desse contexto.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0015",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "label": "Perspectiva alternativa",
+        "type": "tntarticulation:AlternativePerspective",
+        "typeLabel": "Perspectiva alternativa",
+        "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" articulam perspectivas alternativas por evidenciarem diferentes enquadramentos da memória pública da Primeira Guerra Mundial. \"Inhuldiging van standbeeld gn. Jacques\" apresenta a consagração individual de um general em uma cerimônia oficial e militar; \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" registra a rememoração coletiva dos soldados flamengos, associada à afirmação de uma identidade política e de suas reivindicações. A aproximação permite examinar como os dois filmes mobilizam diferentes protagonistas e projetos políticos na construção dessa memória.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0001",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"LEST WE FORGET\", datado de 1918, ao OCD \"Les Fêtes de la Victoire\", de 1919, integra a organização cronológica intencional do TNT-1, permitindo acompanhar a construção cinematográfica da memória da Primeira Guerra Mundial do último ano do conflito ao pós-guerra.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0002",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"Les Fêtes de la Victoire\" ao OCD \"The World’s Greatest Story — Episode 1\", ambos datados de 1919, integra a organização cronológica intencional do TNT-1. A posição relativa dos dois objetos no mesmo ano foi definida pela curadoria, sem pressupor uma precedência temporal não estabelecida pela datação disponível.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0003",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"The World’s Greatest Story — Episode 1\", datado de 1919, ao OCD \"Datorie si sacrificiu\", de 1925, integra a organização cronológica intencional do TNT-1, permitindo acompanhar formas de construção cinematográfica da memória da Primeira Guerra Mundial ao longo do pós-guerra.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0004",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"Datorie si sacrificiu\", datado de 1925, ao OCD \"Blockade... und U-Boot-Krieg\", de 1929, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pelas formas de construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0005",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"Blockade... und U-Boot-Krieg\", datado de 1929, ao OCD \"Inhuldiging van standbeeld gn. Jacques\", de 1930, integra a organização cronológica intencional do TNT-1, conduzindo o percurso das produções do final da década de 1920 às do início da década de 1930.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0006",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"Inhuldiging van standbeeld gn. Jacques\", datado de 1930, ao OCD \"Ecaterina Teodoroiu\", de 1931, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no início da década de 1930.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0007",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"Ecaterina Teodoroiu\", datado de 1931, ao OCD \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\", de 1932, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0008",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\", datado de 1932, ao OCD \"WITH OUR BOYS IN FRANCE\", de 1933, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0009",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"WITH OUR BOYS IN FRANCE\", datado de 1933, ao OCD \"the FIRST WORLD WAR\", de 1934, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0010",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "label": "Sequência cronológica",
+        "type": "tntarticulation:ChronologicalSequence",
+        "typeLabel": "Sequência cronológica",
+        "rationale": "A passagem do OCD \"the FIRST WORLD WAR\", datado de 1934, ao OCD \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\", de 1938, integra a organização cronológica intencional do TNT-1, conduzindo o percurso ao seu último objeto, situado no ano anterior ao início da Segunda Guerra Mundial.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0013",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Aprofundamento de conteúdo",
+        "type": "tntarticulation:ContentDeepening",
+        "typeLabel": "Aprofundamento de conteúdo",
+        "rationale": "A interpretação de \"Blockade... und U-Boot-Krieg\" aprofunda o conteúdo introduzido na interpretação de \"LEST WE FORGET\" ao desenvolver as regras, fases e datas da guerra submarina. Essa retomada amplia a compreensão do contexto em que ocorreu o naufrágio do Lusitania, sem afirmar que o filme alemão trate diretamente desse acontecimento.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0021",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "label": "Continuidade histórica",
+        "type": "tntarticulation:HistoricalContinuity",
+        "typeLabel": "Continuidade histórica",
+        "rationale": "As interpretações de \"the FIRST WORLD WAR\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" estabelecem uma continuidade histórica ao relacionarem a advertência sobre o crescimento do militarismo e a ameaça de uma nova guerra, apresentada pelo filme de 1934, à expansão nazista sobre a Áustria abordada pelo cinejornal de 1938. A aproximação permite acompanhar como a memória da Primeira Guerra Mundial é mobilizada para interpretar conjunturas sucessivas do período entreguerras.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0016",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "label": "Recapitulação histórica",
+        "type": "tntarticulation:HistoricalRecapitulation",
+        "typeLabel": "Recapitulação histórica",
+        "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"LEST WE FORGET\" ao retomar a guerra marítima e submarina nos capítulos IV e VI do documentário. Essa aproximação situa a rememoração do naufrágio do Lusitania em uma retrospectiva mais ampla da Primeira Guerra Mundial, sem afirmar que esses capítulos mencionem especificamente o navio ou utilizem as mesmas imagens de \"LEST WE FORGET\".",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0017",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "label": "Recapitulação histórica",
+        "type": "tntarticulation:HistoricalRecapitulation",
+        "typeLabel": "Recapitulação histórica",
+        "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"Les Fêtes de la Victoire\" ao abordar o Armistício e o estabelecimento da paz no capítulo XI do documentário. Essa aproximação situa a celebração da vitória registrada em Paris em 1919 no contexto do encerramento da Primeira Guerra Mundial, sem afirmar que o capítulo apresente a mesma cerimônia.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0018",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "label": "Recapitulação histórica",
+        "type": "tntarticulation:HistoricalRecapitulation",
+        "typeLabel": "Recapitulação histórica",
+        "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"The World’s Greatest Story — Episode 1\" ao abordar o início da guerra e a mobilização militar no capítulo III do documentário. Essa aproximação relaciona a representação britânica do início do conflito a uma retrospectiva mais ampla da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0019",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Recapitulação histórica",
+        "type": "tntarticulation:HistoricalRecapitulation",
+        "typeLabel": "Recapitulação histórica",
+        "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"Blockade... und U-Boot-Krieg\" ao retomar a guerra marítima e submarina nos capítulos IV e VI do documentário. Essa aproximação situa a narrativa alemã sobre o bloqueio e a guerra submarina em uma retrospectiva mais ampla do conflito, sem pressupor que os filmes adotem a mesma perspectiva ou apresentem os mesmos acontecimentos.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0020",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "Recapitulação histórica",
+        "type": "tntarticulation:HistoricalRecapitulation",
+        "typeLabel": "Recapitulação histórica",
+        "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"WITH OUR BOYS IN FRANCE\" ao abordar a entrada e a expansão das forças norte-americanas na Europa nos capítulos VI e VII do documentário e os combates de 1918 nos capítulos IX e X da mesma obra. As cenas de retorno dos soldados apresentadas por \"WITH OUR BOYS IN FRANCE\" também se aproximam tematicamente do encerramento da guerra e do estabelecimento da paz no capítulo XI do documentário, embora seu resumo nos metadados não mencione explicitamente esse retorno.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0037",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "label": "Formato cinematográfico compartilhado",
+        "type": "tntarticulation:SharedCinematicFormat",
+        "typeLabel": "Formato cinematográfico compartilhado",
+        "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0038",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "label": "Formato cinematográfico compartilhado",
+        "type": "tntarticulation:SharedCinematicFormat",
+        "typeLabel": "Formato cinematográfico compartilhado",
+        "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0039",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "label": "Formato cinematográfico compartilhado",
+        "type": "tntarticulation:SharedCinematicFormat",
+        "typeLabel": "Formato cinematográfico compartilhado",
+        "rationale": "As interpretações de \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0022",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Datorie si sacrificiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0023",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Blockade... und U-Boot-Krieg\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0024",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0025",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0026",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0027",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"Blockade... und U-Boot-Krieg\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0028",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0029",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0030",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0031",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0032",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0033",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0034",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Ecaterina Teodoroiu\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0035",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"Ecaterina Teodoroiu\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0036",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "label": "Representação de conteúdo compartilhado",
+        "type": "tntarticulation:SharedContentRepresentation",
+        "typeLabel": "Representação de conteúdo compartilhado",
+        "rationale": "As interpretações de \"WITH OUR BOYS IN FRANCE\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0014",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "label": "Localização compartilhada",
+        "type": "tntarticulation:SharedLocation",
+        "typeLabel": "Localização compartilhada",
+        "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" compartilham localização por abordarem cerimônias realizadas em Diksmuide, na Bélgica. A aproximação situa no mesmo espaço urbano a inauguração do monumento a Jacques de Dixmude e a Peregrinação do Yser, permitindo relacionar os lugares de memória apresentados pelos dois filmes.",
+        "kind": "articulation"
+      }
+    },
+    {
+      "data": {
+        "id": "https://example.org/tnt/resource/cna_0011",
+        "source": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "target": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "label": "Temática compartilhada",
+        "type": "tntarticulation:SharedTheme",
+        "typeLabel": "Temática compartilhada",
+        "rationale": "As interpretações de \"LEST WE FORGET\" e \"Blockade... und U-Boot-Krieg\" compartilham temática por abordarem a guerra naval e submarina da Primeira Guerra Mundial. Esse contexto comum permite relacionar a rememoração do naufrágio do Lusitania à narrativa sobre o bloqueio e a guerra submarina, sem afirmar que os dois filmes retratem o mesmo acontecimento.",
+        "kind": "articulation"
+      }
+    }
+  ]
+}

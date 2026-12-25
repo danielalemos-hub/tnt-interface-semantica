@@ -1,0 +1,304 @@
+{
+  "sequence": [
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2561"
+  ],
+  "objectsByIri": {
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3387": {
+      "narrativeOrder": 1,
+      "title": "LEST WE FORGET [Main]",
+      "shortTitle": "LEST WE FORGET [Main]",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0001",
+      "interpretationQname": "rec:cni_0001",
+      "interpretationTitle": "Iniciamos nossa jornada com o objeto \"LEST WE FORGET\" (Para que não esq…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_0057": {
+      "narrativeOrder": 2,
+      "title": "Les Fêtes de la Victoire",
+      "shortTitle": "Les Fêtes de la Victoire",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0002",
+      "interpretationQname": "rec:cni_0002",
+      "interpretationTitle": "O segundo objeto deste Trajeto Narrativo Temático nos leva até a França…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3308": {
+      "narrativeOrder": 3,
+      "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]",
+      "shortTitle": "the WORLD'S GREATEST STORY - EPISODE 1 [M…",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0003",
+      "interpretationQname": "rec:cni_0003",
+      "interpretationTitle": "Ainda em 1919, mas agora na Grã-Bretanha, a série \"The World’s Greatest…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663": {
+      "narrativeOrder": 4,
+      "title": "Datorie si sacrificiu",
+      "shortTitle": "Datorie si sacrificiu",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0004",
+      "interpretationQname": "rec:cni_0004",
+      "interpretationTitle": "Seis anos se passaram e agora chegamos a 1925. \"Datorie si sacrificiu\"…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524": {
+      "narrativeOrder": 5,
+      "title": "Blockade... und U-Boot-Krieg",
+      "shortTitle": "Blockade... und U-Boot-Krieg",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0005",
+      "interpretationQname": "rec:cni_0005",
+      "interpretationTitle": "É hora de sairmos da guerra terrestre e partirmos para o alto mar com \"…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2532": {
+      "narrativeOrder": 6,
+      "title": "Inhuldiging van standbeeld gn. Jacques",
+      "shortTitle": "Inhuldiging van standbeeld gn. Jacques",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0006",
+      "interpretationQname": "rec:cni_0006",
+      "interpretationTitle": "O sexto objeto deste Trajeto Narrativo Temático difere de seus antecess…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2664": {
+      "narrativeOrder": 7,
+      "title": "Ecaterina Teodoroiu",
+      "shortTitle": "Ecaterina Teodoroiu",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0007",
+      "interpretationQname": "rec:cni_0007",
+      "interpretationTitle": "Seguindo na linha de homenagens, voltamos à Romênia, agora em 1931, par…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2585": {
+      "narrativeOrder": 8,
+      "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN",
+      "shortTitle": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUID…",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0008",
+      "interpretationQname": "rec:cni_0008",
+      "interpretationTitle": "De volta à Bélgica, o filme \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDE…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3262": {
+      "narrativeOrder": 9,
+      "title": "WITH OUR BOYS IN FRANCE [Main]",
+      "shortTitle": "WITH OUR BOYS IN FRANCE [Main]",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0009",
+      "interpretationQname": "rec:cni_0009",
+      "interpretationTitle": "Em 1933, o filme \"WITH OUR BOYS IN FRANCE\" (Com nossos rapazes na Franç…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3348": {
+      "narrativeOrder": 10,
+      "title": "the FIRST WORLD WAR [Main]",
+      "shortTitle": "the FIRST WORLD WAR [Main]",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0010",
+      "interpretationQname": "rec:cni_0010",
+      "interpretationTitle": "O penúltimo objeto deste Trajeto Narrativo Temático é uma retrospectiva…"
+    },
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2561": {
+      "narrativeOrder": 11,
+      "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA",
+      "shortTitle": "INDEPENDENCIA (sic) TXECOSLOVACA, LA",
+      "interpretationIri": "https://example.org/tnt/resource/cni_0011",
+      "interpretationQname": "rec:cni_0011",
+      "interpretationTitle": "O último objeto deste Trajeto Narrativo Temático é datado de 1938, apen…"
+    }
+  },
+  "incidentArticulationsByObject": {
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3387": [
+      "https://example.org/tnt/resource/cna_0012",
+      "https://example.org/tnt/resource/cna_0001",
+      "https://example.org/tnt/resource/cna_0013",
+      "https://example.org/tnt/resource/cna_0016",
+      "https://example.org/tnt/resource/cna_0011"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524": [
+      "https://example.org/tnt/resource/cna_0012",
+      "https://example.org/tnt/resource/cna_0004",
+      "https://example.org/tnt/resource/cna_0005",
+      "https://example.org/tnt/resource/cna_0013",
+      "https://example.org/tnt/resource/cna_0019",
+      "https://example.org/tnt/resource/cna_0023",
+      "https://example.org/tnt/resource/cna_0027",
+      "https://example.org/tnt/resource/cna_0031",
+      "https://example.org/tnt/resource/cna_0032",
+      "https://example.org/tnt/resource/cna_0033",
+      "https://example.org/tnt/resource/cna_0011"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2532": [
+      "https://example.org/tnt/resource/cna_0015",
+      "https://example.org/tnt/resource/cna_0005",
+      "https://example.org/tnt/resource/cna_0006",
+      "https://example.org/tnt/resource/cna_0037",
+      "https://example.org/tnt/resource/cna_0038",
+      "https://example.org/tnt/resource/cna_0014"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2585": [
+      "https://example.org/tnt/resource/cna_0015",
+      "https://example.org/tnt/resource/cna_0007",
+      "https://example.org/tnt/resource/cna_0008",
+      "https://example.org/tnt/resource/cna_0037",
+      "https://example.org/tnt/resource/cna_0039",
+      "https://example.org/tnt/resource/cna_0014"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_0057": [
+      "https://example.org/tnt/resource/cna_0001",
+      "https://example.org/tnt/resource/cna_0002",
+      "https://example.org/tnt/resource/cna_0017"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3308": [
+      "https://example.org/tnt/resource/cna_0002",
+      "https://example.org/tnt/resource/cna_0003",
+      "https://example.org/tnt/resource/cna_0018",
+      "https://example.org/tnt/resource/cna_0022",
+      "https://example.org/tnt/resource/cna_0023",
+      "https://example.org/tnt/resource/cna_0024",
+      "https://example.org/tnt/resource/cna_0025",
+      "https://example.org/tnt/resource/cna_0026"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663": [
+      "https://example.org/tnt/resource/cna_0003",
+      "https://example.org/tnt/resource/cna_0004",
+      "https://example.org/tnt/resource/cna_0022",
+      "https://example.org/tnt/resource/cna_0027",
+      "https://example.org/tnt/resource/cna_0028",
+      "https://example.org/tnt/resource/cna_0029",
+      "https://example.org/tnt/resource/cna_0030"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2664": [
+      "https://example.org/tnt/resource/cna_0006",
+      "https://example.org/tnt/resource/cna_0007",
+      "https://example.org/tnt/resource/cna_0024",
+      "https://example.org/tnt/resource/cna_0028",
+      "https://example.org/tnt/resource/cna_0031",
+      "https://example.org/tnt/resource/cna_0034",
+      "https://example.org/tnt/resource/cna_0035"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3262": [
+      "https://example.org/tnt/resource/cna_0008",
+      "https://example.org/tnt/resource/cna_0009",
+      "https://example.org/tnt/resource/cna_0020",
+      "https://example.org/tnt/resource/cna_0025",
+      "https://example.org/tnt/resource/cna_0029",
+      "https://example.org/tnt/resource/cna_0032",
+      "https://example.org/tnt/resource/cna_0034",
+      "https://example.org/tnt/resource/cna_0036"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0009",
+      "https://example.org/tnt/resource/cna_0010",
+      "https://example.org/tnt/resource/cna_0021",
+      "https://example.org/tnt/resource/cna_0016",
+      "https://example.org/tnt/resource/cna_0017",
+      "https://example.org/tnt/resource/cna_0018",
+      "https://example.org/tnt/resource/cna_0019",
+      "https://example.org/tnt/resource/cna_0020",
+      "https://example.org/tnt/resource/cna_0026",
+      "https://example.org/tnt/resource/cna_0030",
+      "https://example.org/tnt/resource/cna_0033",
+      "https://example.org/tnt/resource/cna_0035",
+      "https://example.org/tnt/resource/cna_0036"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2561": [
+      "https://example.org/tnt/resource/cna_0010",
+      "https://example.org/tnt/resource/cna_0021",
+      "https://example.org/tnt/resource/cna_0038",
+      "https://example.org/tnt/resource/cna_0039"
+    ]
+  },
+  "pairArticulationsByObjects": {
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_3387": [
+      "https://example.org/tnt/resource/cna_0012",
+      "https://example.org/tnt/resource/cna_0013",
+      "https://example.org/tnt/resource/cna_0011"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2532 | https://example.org/tnt/resource/ocd-ww1-propaganda_2585": [
+      "https://example.org/tnt/resource/cna_0015",
+      "https://example.org/tnt/resource/cna_0037",
+      "https://example.org/tnt/resource/cna_0014"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_0057 | https://example.org/tnt/resource/ocd-ww1-propaganda_3387": [
+      "https://example.org/tnt/resource/cna_0001"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_0057 | https://example.org/tnt/resource/ocd-ww1-propaganda_3308": [
+      "https://example.org/tnt/resource/cna_0002"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663 | https://example.org/tnt/resource/ocd-ww1-propaganda_3308": [
+      "https://example.org/tnt/resource/cna_0003",
+      "https://example.org/tnt/resource/cna_0022"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_2663": [
+      "https://example.org/tnt/resource/cna_0004",
+      "https://example.org/tnt/resource/cna_0027"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_2532": [
+      "https://example.org/tnt/resource/cna_0005"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2532 | https://example.org/tnt/resource/ocd-ww1-propaganda_2664": [
+      "https://example.org/tnt/resource/cna_0006"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2585 | https://example.org/tnt/resource/ocd-ww1-propaganda_2664": [
+      "https://example.org/tnt/resource/cna_0007"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2585 | https://example.org/tnt/resource/ocd-ww1-propaganda_3262": [
+      "https://example.org/tnt/resource/cna_0008"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3262 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0009",
+      "https://example.org/tnt/resource/cna_0020",
+      "https://example.org/tnt/resource/cna_0036"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2561 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0010",
+      "https://example.org/tnt/resource/cna_0021"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3348 | https://example.org/tnt/resource/ocd-ww1-propaganda_3387": [
+      "https://example.org/tnt/resource/cna_0016"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_0057 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0017"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3308 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0018",
+      "https://example.org/tnt/resource/cna_0026"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0019",
+      "https://example.org/tnt/resource/cna_0033"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2532 | https://example.org/tnt/resource/ocd-ww1-propaganda_2561": [
+      "https://example.org/tnt/resource/cna_0038"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2561 | https://example.org/tnt/resource/ocd-ww1-propaganda_2585": [
+      "https://example.org/tnt/resource/cna_0039"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_3308": [
+      "https://example.org/tnt/resource/cna_0023"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2664 | https://example.org/tnt/resource/ocd-ww1-propaganda_3308": [
+      "https://example.org/tnt/resource/cna_0024"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_3262 | https://example.org/tnt/resource/ocd-ww1-propaganda_3308": [
+      "https://example.org/tnt/resource/cna_0025"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663 | https://example.org/tnt/resource/ocd-ww1-propaganda_2664": [
+      "https://example.org/tnt/resource/cna_0028"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663 | https://example.org/tnt/resource/ocd-ww1-propaganda_3262": [
+      "https://example.org/tnt/resource/cna_0029"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2663 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0030"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_2664": [
+      "https://example.org/tnt/resource/cna_0031"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2524 | https://example.org/tnt/resource/ocd-ww1-propaganda_3262": [
+      "https://example.org/tnt/resource/cna_0032"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2664 | https://example.org/tnt/resource/ocd-ww1-propaganda_3262": [
+      "https://example.org/tnt/resource/cna_0034"
+    ],
+    "https://example.org/tnt/resource/ocd-ww1-propaganda_2664 | https://example.org/tnt/resource/ocd-ww1-propaganda_3348": [
+      "https://example.org/tnt/resource/cna_0035"
+    ]
+  }
+}

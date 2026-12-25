@@ -1,0 +1,112 @@
+{
+  "iri": "https://example.org/tnt/themes/WWIThemeScheme",
+  "qname": "wwitheme:WWIThemeScheme",
+  "label": "Vocabulário temático da Primeira Guerra Mundial",
+  "definition": "vocabulário controlado criado a partir dos rótulos temáticos recuperados da Europeana para objetos culturais associados à Primeira Guerra Mundial e ao recorte temático propaganda.",
+  "topConcepts": [
+    {
+      "iri": "https://example.org/tnt/themes/WarAndMilitaryOperations",
+      "qname": "wwitheme:WarAndMilitaryOperations",
+      "label": "War and military operations",
+      "altLabel": null,
+      "notation": "theme_group_01",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/PropagandaPoliticsAndPublicLife",
+      "qname": "wwitheme:PropagandaPoliticsAndPublicLife",
+      "label": "Propaganda, politics and public life",
+      "altLabel": null,
+      "notation": "theme_group_02",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/VisualAudiovisualAndArtisticMedia",
+      "qname": "wwitheme:VisualAudiovisualAndArtisticMedia",
+      "label": "Visual, audiovisual and artistic media",
+      "altLabel": null,
+      "notation": "theme_group_03",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/PrintedDocumentaryAndInformationForms",
+      "qname": "wwitheme:PrintedDocumentaryAndInformationForms",
+      "label": "Printed, documentary and information forms",
+      "altLabel": null,
+      "notation": "theme_group_04",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/PlacesPeoplesAndHistoricalContexts",
+      "qname": "wwitheme:PlacesPeoplesAndHistoricalContexts",
+      "label": "Places, peoples and historical contexts",
+      "altLabel": null,
+      "notation": "theme_group_05",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/SocietyGroupsAndDailyLife",
+      "qname": "wwitheme:SocietyGroupsAndDailyLife",
+      "label": "Society, groups and daily life",
+      "altLabel": null,
+      "notation": "theme_group_06",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/EconomyIndustryAndMaterialResources",
+      "qname": "wwitheme:EconomyIndustryAndMaterialResources",
+      "label": "Economy, industry and material resources",
+      "altLabel": null,
+      "notation": "theme_group_07",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/HealthCareAndHumanitarianExperience",
+      "qname": "wwitheme:HealthCareAndHumanitarianExperience",
+      "label": "Health care and humanitarian experience",
+      "altLabel": null,
+      "notation": "theme_group_08",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/MemoryCommemorationAndHeritage",
+      "qname": "wwitheme:MemoryCommemorationAndHeritage",
+      "label": "Memory, commemoration and heritage",
+      "altLabel": null,
+      "notation": "theme_group_09",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/TechnologyTransportAndInfrastructure",
+      "qname": "wwitheme:TechnologyTransportAndInfrastructure",
+      "label": "Technology, transport and infrastructure",
+      "altLabel": null,
+      "notation": "theme_group_11",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/SportsLeisureAndRecreation",
+      "qname": "wwitheme:SportsLeisureAndRecreation",
+      "label": "Sports, leisure and recreation",
+      "altLabel": null,
+      "notation": "theme_group_12",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/MaterialCultureAndObjects",
+      "qname": "wwitheme:MaterialCultureAndObjects",
+      "label": "Material culture and objects",
+      "altLabel": null,
+      "notation": "theme_group_13",
+      "broader": []
+    },
+    {
+      "iri": "https://example.org/tnt/themes/NatureEnvironmentAndLandscape",
+      "qname": "wwitheme:NatureEnvironmentAndLandscape",
+      "label": "Nature, environment and landscape",
+      "altLabel": null,
+      "notation": "theme_group_14",
+      "broader": []
+    }
+  ]
+}

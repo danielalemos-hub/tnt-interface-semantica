@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TNT — Cinema e memória da Primeira Guerra Mundial</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Trajetos Narrativos Temáticos</p>
+      <h1>Cinema e memória da Primeira Guerra Mundial</h1>
+      <p class="lede">
+        Exposição digital interativa para explorar objetos culturais, interpretações curatoriais,
+        articulações narrativo-curatoriais e fontes documentais.
+      </p>
+      <div class="hero__actions">
+        <a href="#objetos" class="button button--primary">Explorar objetos</a>
+        <a href="#grafo" class="button">Ver grafo</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <a href="#visao-geral">Visão geral</a>
+    <a href="#objetos">Objetos</a>
+    <a href="#articulacoes">Articulações</a>
+    <a href="#grafo">Grafo</a>
+    <a href="#sobre-prototipo">Sobre o protótipo</a>
+  </nav>
+
+  <main id="conteudo">
+    <section id="visao-geral" class="panel panel--wide">
+      <div class="panel__header">
+        <h2>Caracterização do TNT</h2>
+        <span class="badge" id="dataset-status">Carregando dados…</span>
+      </div>
+      <div id="narrative-card" class="card card--prose"></div>
+    </section>
+
+    <section id="objetos" class="panel panel--wide">
+      <div class="panel__header">
+        <h2>Objetos culturais</h2>
+        <div class="controls">
+          <input id="object-search" type="search" placeholder="Filtrar objetos por título ou IRI" />
+          <select id="object-order">
+            <option value="seq">Sequência narrativa</option>
+            <option value="title">Título</option>
+          </select>
+        </div>
+      </div>
+      <div id="sequence-controls" class="sequence-controls"></div>
+      <div class="split">
+        <div id="object-list" class="stack"></div>
+        <aside id="object-detail" class="sidebar card card--prose"></aside>
+      </div>
+    </section>
+
+    <section id="articulacoes" class="panel panel--wide">
+      <div class="panel__header">
+        <h2>Articulações narrativo-curatoriais</h2>
+        <div class="controls">
+          <input id="articulation-search" type="search" placeholder="Filtrar por texto, tipo ou IRI" />
+          <select id="articulation-type-filter">
+            <option value="all">Todos os tipos</option>
+          </select>
+        </div>
+      </div>
+      <div class="card card--prose">
+        <h3>Consulta contextual</h3>
+        <div class="query-grid">
+          <label>Primeiro objeto
+            <select id="query-object-1"></select>
+          </label>
+          <label>Segundo objeto (opcional)
+            <select id="query-object-2"></select>
+          </label>
+          <label>Tipo de articulação
+            <select id="query-type-filter"></select>
+          </label>
+        </div>
+        <div class="hero__actions">
+          <button id="apply-query" class="button button--primary" type="button">Ver resultados no grafo</button>
+          <button id="clear-query" class="button" type="button">Limpar seleção de objetos</button>
+          <button id="clear-filters" class="button" type="button">Limpar todos os filtros</button>
+        </div>
+        <div id="query-summary" class="prose small"></div>
+      </div>
+      <div id="articulation-summary" class="card card--prose"></div>
+      <div class="split">
+        <div id="articulation-list" class="stack"></div>
+        <aside class="sidebar">
+          <div class="card card--prose">
+            <h3>Seleção e resultados</h3>
+            <div id="graph-selection" class="prose small"></div>
+            <p class="small">A consulta é definida pelos campos acima; a seleção no grafo serve apenas para inspeção.</p>
+            <button id="clear-selection" class="button button--secondary" type="button">Limpar seleção de objetos</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="grafo" class="panel panel--wide">
+      <div class="panel__header">
+        <h2>Grafo interativo</h2>
+        <div class="controls controls--wrap">
+          <label><input type="radio" name="graph-mode" value="simplified" checked /> Visão simplificada</label>
+          <label><input type="radio" name="graph-mode" value="expanded" /> Visão expandida</label>
+          <label><input id="graph-show-interpretations" type="checkbox" /> Mostrar interpretações curatoriais</label>
+          <button id="graph-return-narrative" class="button" type="button" data-return-narrative hidden>Retornar ao grafo narrativo-curatorial</button>
+        </div>
+      </div>
+      <div class="card card--prose">
+        <h3>Consulta contextual no grafo</h3>
+        <p class="small">Os parâmetros abaixo compartilham o mesmo estado da seção “Articulações”. A inspeção de nós no grafo não altera a consulta.</p>
+        <div class="query-grid">
+          <label>Primeiro objeto
+            <select id="graph-query-object-1"></select>
+          </label>
+          <label>Segundo objeto (opcional)
+            <select id="graph-query-object-2"></select>
+          </label>
+          <label>Tipo de articulação
+            <select id="graph-query-type-filter"></select>
+          </label>
+        </div>
+        <div class="hero__actions">
+          <button id="graph-apply-query" class="button button--primary" type="button">Ver resultados no grafo</button>
+          <button id="graph-clear-query" class="button" type="button">Limpar seleção de objetos</button>
+          <button id="graph-clear-filters" class="button" type="button">Limpar todos os filtros</button>
+          <button id="graph-fit-graph" class="button" type="button">Ajustar enquadramento</button>
+        </div>
+        <div id="graph-query-summary" class="prose small"></div>
+      </div>
+      <div class="graph-layout">
+        <div id="graph" class="graph" role="img" aria-label="Grafo interativo"></div>
+        <aside class="sidebar">
+          <div id="graph-details" class="card card--prose"></div>
+          <div id="graph-legend" class="card card--prose"></div>
+          <div id="graph-hint" class="card card--prose small"></div>
+        </aside>
+      </div>
+      <div id="graph-type-filters" class="chips"></div>
+    </section>
+
+    <section id="sobre-prototipo" class="panel panel--wide">
+      <div class="panel__header">
+        <h2>Sobre o protótipo</h2>
+      </div>
+      <div id="documentation" class="card card--prose"></div>
+      <div id="validation" class="card card--prose"></div>
+    </section>
+  </main>
+
+  <script src="./assets/vendor/cytoscape.min.js"></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>

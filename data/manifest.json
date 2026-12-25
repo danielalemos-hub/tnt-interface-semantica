@@ -1,0 +1,13 @@
+{
+  "versions": {
+    "python": "3.x",
+    "rdflib": "7.1.4",
+    "cytoscape": "3.30.4"
+  },
+  "counts": {
+    "objects": 11,
+    "interpretations": 11,
+    "articulations": 39,
+    "typesUsed": 9
+  }
+}

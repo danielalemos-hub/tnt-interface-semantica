@@ -1,0 +1,540 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "object_count",
+      "ok": true,
+      "details": "esperado 11, obtido 11"
+    },
+    {
+      "name": "interpretation_count",
+      "ok": true,
+      "details": "esperado 11, obtido 11"
+    },
+    {
+      "name": "articulation_count",
+      "ok": true,
+      "details": "esperado 39, obtido 39"
+    },
+    {
+      "name": "simplified_edge_count",
+      "ok": true,
+      "details": "esperado 39, obtido 39"
+    },
+    {
+      "name": "expanded_articulation_nodes",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "rdf_object_iri_set",
+      "ok": true,
+      "details": ""
+    },
+    {
+      "name": "narrative_iri",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/mn_0001"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0012",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0012"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0012",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0012"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0015",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0015"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0015",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0015"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0001",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0001"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0001",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0001"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0002",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0002"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0002",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0002"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0003",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0003"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0003",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0003"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0004",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0004"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0004",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0004"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0005",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0005"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0005",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0005"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0006",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0006"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0006",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0006"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0007",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0007"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0007",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0007"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0008",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0008"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0008",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0008"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0009",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0009"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0009",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0009"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0010",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0010"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0010",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0010"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0013",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0013"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0013",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0013"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0021",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0021"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0021",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0021"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0016",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0016"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0016",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0016"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0017",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0017"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0017",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0017"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0018",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0018"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0018",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0018"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0019",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0019"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0019",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0019"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0020",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0020"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0020",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0020"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0037",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0037"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0037",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0037"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0038",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0038"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0038",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0038"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0039",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0039"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0039",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0039"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0022",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0022"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0022",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0022"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0023",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0023"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0023",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0023"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0024",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0024"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0024",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0024"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0025",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0025"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0025",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0025"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0026",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0026"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0026",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0026"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0027",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0027"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0027",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0027"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0028",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0028"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0028",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0028"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0029",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0029"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0029",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0029"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0030",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0030"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0030",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0030"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0031",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0031"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0031",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0031"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0032",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0032"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0032",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0032"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0033",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0033"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0033",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0033"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0034",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0034"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0034",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0034"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0035",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0035"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0035",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0035"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0036",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0036"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0036",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0036"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0014",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0014"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0014",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0014"
+    },
+    {
+      "name": "articulation_direction_rec:cna_0011",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0011"
+    },
+    {
+      "name": "articulation_provenance_rec:cna_0011",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cna_0011"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0001",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0001"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0001",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0001"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0002",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0002"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0002",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0002"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0003",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0003"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0003",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0003"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0004",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0004"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0004",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0004"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0005",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0005"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0005",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0005"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0006",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0006"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0006",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0006"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0007",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0007"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0007",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0007"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0008",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0008"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0008",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0008"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0009",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0009"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0009",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0009"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0010",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0010"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0010",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0010"
+    },
+    {
+      "name": "interpretation_provenance_rec:cni_0011",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0011"
+    },
+    {
+      "name": "interpretation_text_rec:cni_0011",
+      "ok": true,
+      "details": "https://example.org/tnt/resource/cni_0011"
+    }
+  ]
+}

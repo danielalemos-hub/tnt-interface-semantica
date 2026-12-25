@@ -1,0 +1,105 @@
+{
+  "iri": "https://example.org/tnt/rights/WWIRightsScheme",
+  "qname": "wwirights:WWIRightsScheme",
+  "label": "Lista controlada de declarações de direitos do corpus",
+  "concepts": [
+    {
+      "iri": "https://example.org/tnt/rights/CCBYNCSA40",
+      "qname": "wwirights:CCBYNCSA40",
+      "label": "CC BY-NC-SA 4.0",
+      "altLabel": null,
+      "notation": "CC BY-NC-SA 4.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CCBYNCND20",
+      "qname": "wwirights:CCBYNCND20",
+      "label": "CC BY-NC-ND 2.0",
+      "altLabel": null,
+      "notation": "CC BY-NC-ND 2.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CCBYNC40",
+      "qname": "wwirights:CCBYNC40",
+      "label": "CC BY-NC 4.0",
+      "altLabel": null,
+      "notation": "CC BY-NC 4.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CCBYSA30",
+      "qname": "wwirights:CCBYSA30",
+      "label": "CC BY-SA 3.0",
+      "altLabel": null,
+      "notation": "CC BY-SA 3.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/InCopyright",
+      "qname": "wwirights:InCopyright",
+      "label": "In Copyright",
+      "altLabel": null,
+      "notation": "In Copyright"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/PublicDomainMark10",
+      "qname": "wwirights:PublicDomainMark10",
+      "label": "Public Domain Mark 1.0",
+      "altLabel": null,
+      "notation": "Public Domain Mark 1.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CCBYNCND40",
+      "qname": "wwirights:CCBYNCND40",
+      "label": "CC BY-NC-ND 4.0",
+      "altLabel": null,
+      "notation": "CC BY-NC-ND 4.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CCBYSA40",
+      "qname": "wwirights:CCBYSA40",
+      "label": "CC BY-SA 4.0",
+      "altLabel": null,
+      "notation": "CC BY-SA 4.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/NoCopyrightOtherKnownLegalRestrictions",
+      "qname": "wwirights:NoCopyrightOtherKnownLegalRestrictions",
+      "label": "No Copyright – Other Known Legal Restrictions",
+      "altLabel": null,
+      "notation": "No Copyright – Other Known Legal Restrictions"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/InCopyrightEducationalUsePermitted",
+      "qname": "wwirights:InCopyrightEducationalUsePermitted",
+      "label": "In Copyright – Educational Use Permitted",
+      "altLabel": null,
+      "notation": "In Copyright – Educational Use Permitted"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/InCopyrightEUOrphanWork",
+      "qname": "wwirights:InCopyrightEUOrphanWork",
+      "label": "In Copyright – EU Orphan Work",
+      "altLabel": null,
+      "notation": "In Copyright – EU Orphan Work"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CCBY40",
+      "qname": "wwirights:CCBY40",
+      "label": "CC BY 4.0",
+      "altLabel": null,
+      "notation": "CC BY 4.0"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/NoCopyrightNonCommercialUseOnly",
+      "qname": "wwirights:NoCopyrightNonCommercialUseOnly",
+      "label": "No Copyright – Non-Commercial Use Only",
+      "altLabel": null,
+      "notation": "No Copyright – Non-Commercial Use Only"
+    },
+    {
+      "iri": "https://example.org/tnt/rights/CC010UniversalPublicDomainDedication",
+      "qname": "wwirights:CC010UniversalPublicDomainDedication",
+      "label": "CC0 1.0 Universal (Public Domain Dedication)",
+      "altLabel": null,
+      "notation": "CC0 1.0 Universal (Public Domain Dedication)"
+    }
+  ]
+}

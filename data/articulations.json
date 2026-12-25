@@ -1,0 +1,2926 @@
+[
+  {
+    "iri": "https://example.org/tnt/resource/cna_0012",
+    "qname": "rec:cna_0012",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "qname": "rec:ocd-ww1-propaganda_3387",
+        "title": "LEST WE FORGET [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/AlternativePerspective",
+        "qname": "tntarticulation:AlternativePerspective",
+        "label": "Alternative Perspective",
+        "altLabel": "Perspectiva alternativa",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por apresentarem diferentes perspectivas sobre um contexto compartilhado.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+            "qname": "tntarticulation:ContextualComplementation",
+            "label": "Contextual Complementation"
+          }
+        ]
+      }
+    ],
+    "rationale": "As interpretações de \"LEST WE FORGET\" e \"Blockade... und U-Boot-Krieg\" articulam perspectivas alternativas por evidenciarem diferentes enquadramentos da guerra naval e submarina. \"LEST WE FORGET\" apresenta o sofrimento das vítimas do Lusitania e condena o ataque alemão; \"Blockade... und U-Boot-Krieg\" apresenta a atuação submarina alemã como reação ao bloqueio britânico. A aproximação permite examinar como os filmes constroem memórias distintas desse contexto.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3387",
+        "qname": "rec:mr_wwi_propaganda_3387",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/678"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0001",
+        "qname": "rec:cni_0001",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0005",
+        "qname": "rec:cni_0005",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0015",
+    "qname": "rec:cna_0015",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "title": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/AlternativePerspective",
+        "qname": "tntarticulation:AlternativePerspective",
+        "label": "Alternative Perspective",
+        "altLabel": "Perspectiva alternativa",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por apresentarem diferentes perspectivas sobre um contexto compartilhado.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+            "qname": "tntarticulation:ContextualComplementation",
+            "label": "Contextual Complementation"
+          }
+        ]
+      }
+    ],
+    "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" articulam perspectivas alternativas por evidenciarem diferentes enquadramentos da memória pública da Primeira Guerra Mundial. \"Inhuldiging van standbeeld gn. Jacques\" apresenta a consagração individual de um general em uma cerimônia oficial e militar; \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" registra a rememoração coletiva dos soldados flamengos, associada à afirmação de uma identidade política e de suas reivindicações. A aproximação permite examinar como os dois filmes mobilizam diferentes protagonistas e projetos políticos na construção dessa memória.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0006",
+        "qname": "rec:cni_0006",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0008",
+        "qname": "rec:cni_0008",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0001",
+    "qname": "rec:cna_0001",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "qname": "rec:ocd-ww1-propaganda_3387",
+        "title": "LEST WE FORGET [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "qname": "rec:ocd-ww1-propaganda_0057",
+        "title": "Les Fêtes de la Victoire"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"LEST WE FORGET\", datado de 1918, ao OCD \"Les Fêtes de la Victoire\", de 1919, integra a organização cronológica intencional do TNT-1, permitindo acompanhar a construção cinematográfica da memória da Primeira Guerra Mundial do último ano do conflito ao pós-guerra.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_655a",
+        "qname": "ns1:IWM_655a",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08604/_filmportal_de_node_1224943",
+        "qname": "ns7:_filmportal_de_node_1224943",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0002",
+    "qname": "rec:cna_0002",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "qname": "rec:ocd-ww1-propaganda_0057",
+        "title": "Les Fêtes de la Victoire"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"Les Fêtes de la Victoire\" ao OCD \"The World’s Greatest Story — Episode 1\", ambos datados de 1919, integra a organização cronológica intencional do TNT-1. A posição relativa dos dois objetos no mesmo ano foi definida pela curadoria, sem pressupor uma precedência temporal não estabelecida pela datação disponível.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08604/_filmportal_de_node_1224943",
+        "qname": "ns7:_filmportal_de_node_1224943",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0003",
+    "qname": "rec:cna_0003",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"The World’s Greatest Story — Episode 1\", datado de 1919, ao OCD \"Datorie si sacrificiu\", de 1925, integra a organização cronológica intencional do TNT-1, permitindo acompanhar formas de construção cinematográfica da memória da Primeira Guerra Mundial ao longo do pós-guerra.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0004",
+    "qname": "rec:cna_0004",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"Datorie si sacrificiu\", datado de 1925, ao OCD \"Blockade... und U-Boot-Krieg\", de 1929, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pelas formas de construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0005",
+    "qname": "rec:cna_0005",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "title": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"Blockade... und U-Boot-Krieg\", datado de 1929, ao OCD \"Inhuldiging van standbeeld gn. Jacques\", de 1930, integra a organização cronológica intencional do TNT-1, conduzindo o percurso das produções do final da década de 1920 às do início da década de 1930.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08623/12994",
+        "qname": "ns19:12994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0006",
+    "qname": "rec:cna_0006",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "title": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"Inhuldiging van standbeeld gn. Jacques\", datado de 1930, ao OCD \"Ecaterina Teodoroiu\", de 1931, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no início da década de 1930.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08623/12994",
+        "qname": "ns19:12994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0007",
+    "qname": "rec:cna_0007",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"Ecaterina Teodoroiu\", datado de 1931, ao OCD \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\", de 1932, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08623/13076",
+        "qname": "ns19:13076",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0008",
+    "qname": "rec:cna_0008",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\", datado de 1932, ao OCD \"WITH OUR BOYS IN FRANCE\", de 1933, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08623/13076",
+        "qname": "ns19:13076",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0009",
+    "qname": "rec:cna_0009",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"WITH OUR BOYS IN FRANCE\", datado de 1933, ao OCD \"the FIRST WORLD WAR\", de 1934, integra a organização cronológica intencional do TNT-1, dando continuidade ao percurso pela construção cinematográfica da memória da Primeira Guerra Mundial no período entreguerras.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0010",
+    "qname": "rec:cna_0010",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "qname": "rec:ocd-ww1-propaganda_2561",
+        "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ChronologicalSequence",
+        "qname": "tntarticulation:ChronologicalSequence",
+        "label": "Chronological Sequence",
+        "altLabel": "Sequência cronológica",
+        "definition": "Articulação entre objetos culturais cuja sucessão no Trajeto Narrativo Temático foi estabelecida intencionalmente pela curadoria com base na datação dos objetos para desenvolver temporalmente a narrativa.",
+        "broader": []
+      }
+    ],
+    "rationale": "A passagem do OCD \"the FIRST WORLD WAR\", datado de 1934, ao OCD \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\", de 1938, integra a organização cronológica intencional do TNT-1, conduzindo o percurso ao seu último objeto, situado no ano anterior ao início da Segunda Guerra Mundial.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08641/1037479000000476499",
+        "qname": "ns49:1037479000000476499",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0013",
+    "qname": "rec:cna_0013",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "qname": "rec:ocd-ww1-propaganda_3387",
+        "title": "LEST WE FORGET [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/ContentDeepening",
+        "qname": "tntarticulation:ContentDeepening",
+        "label": "Content Deepening",
+        "altLabel": "Aprofundamento de conteúdo",
+        "definition": "Articulação entre objetos culturais em que a interpretação de um objeto desenvolve com maior detalhe um conteúdo abordado na interpretação do outro.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+            "qname": "tntarticulation:ContextualComplementation",
+            "label": "Contextual Complementation"
+          }
+        ]
+      }
+    ],
+    "rationale": "A interpretação de \"Blockade... und U-Boot-Krieg\" aprofunda o conteúdo introduzido na interpretação de \"LEST WE FORGET\" ao desenvolver as regras, fases e datas da guerra submarina. Essa retomada amplia a compreensão do contexto em que ocorreu o naufrágio do Lusitania, sem afirmar que o filme alemão trate diretamente desse acontecimento.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3387",
+        "qname": "rec:mr_wwi_propaganda_3387",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/678"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0001",
+        "qname": "rec:cni_0001",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0005",
+        "qname": "rec:cni_0005",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0021",
+    "qname": "rec:cna_0021",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "qname": "rec:ocd-ww1-propaganda_2561",
+        "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/HistoricalContinuity",
+        "qname": "tntarticulation:HistoricalContinuity",
+        "label": "Historical Continuity",
+        "altLabel": "Continuidade histórica",
+        "definition": "Articulação entre objetos culturais em que a curadoria relaciona acontecimentos ou processos de momentos distintos como desdobramentos históricos.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+            "qname": "tntarticulation:HistoricalArticulation",
+            "label": "Historical Articulation"
+          }
+        ]
+      }
+    ],
+    "rationale": "As interpretações de \"the FIRST WORLD WAR\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" estabelecem uma continuidade histórica ao relacionarem a advertência sobre o crescimento do militarismo e a ameaça de uma nova guerra, apresentada pelo filme de 1934, à expansão nazista sobre a Áustria abordada pelo cinejornal de 1938. A aproximação permite acompanhar como a memória da Primeira Guerra Mundial é mobilizada para interpretar conjunturas sucessivas do período entreguerras.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0010",
+        "qname": "rec:cni_0010",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0011",
+        "qname": "rec:cni_0011",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0016",
+    "qname": "rec:cna_0016",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "qname": "rec:ocd-ww1-propaganda_3387",
+        "title": "LEST WE FORGET [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/HistoricalRecapitulation",
+        "qname": "tntarticulation:HistoricalRecapitulation",
+        "label": "Historical Recapitulation",
+        "altLabel": "Recapitulação histórica",
+        "definition": "Articulação entre objetos culturais em que a interpretação de um objeto retoma e reúne acontecimentos ou contextos abordados na interpretação do outro.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+            "qname": "tntarticulation:HistoricalArticulation",
+            "label": "Historical Articulation"
+          }
+        ]
+      }
+    ],
+    "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"LEST WE FORGET\" ao retomar a guerra marítima e submarina nos capítulos IV e VI do documentário. Essa aproximação situa a rememoração do naufrágio do Lusitania em uma retrospectiva mais ampla da Primeira Guerra Mundial, sem afirmar que esses capítulos mencionem especificamente o navio ou utilizem as mesmas imagens de \"LEST WE FORGET\".",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0010",
+        "qname": "rec:cni_0010",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0001",
+        "qname": "rec:cni_0001",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0017",
+    "qname": "rec:cna_0017",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_0057",
+        "qname": "rec:ocd-ww1-propaganda_0057",
+        "title": "Les Fêtes de la Victoire"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/HistoricalRecapitulation",
+        "qname": "tntarticulation:HistoricalRecapitulation",
+        "label": "Historical Recapitulation",
+        "altLabel": "Recapitulação histórica",
+        "definition": "Articulação entre objetos culturais em que a interpretação de um objeto retoma e reúne acontecimentos ou contextos abordados na interpretação do outro.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+            "qname": "tntarticulation:HistoricalArticulation",
+            "label": "Historical Articulation"
+          }
+        ]
+      }
+    ],
+    "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"Les Fêtes de la Victoire\" ao abordar o Armistício e o estabelecimento da paz no capítulo XI do documentário. Essa aproximação situa a celebração da vitória registrada em Paris em 1919 no contexto do encerramento da Primeira Guerra Mundial, sem afirmar que o capítulo apresente a mesma cerimônia.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0010",
+        "qname": "rec:cni_0010",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0002",
+        "qname": "rec:cni_0002",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0018",
+    "qname": "rec:cna_0018",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/HistoricalRecapitulation",
+        "qname": "tntarticulation:HistoricalRecapitulation",
+        "label": "Historical Recapitulation",
+        "altLabel": "Recapitulação histórica",
+        "definition": "Articulação entre objetos culturais em que a interpretação de um objeto retoma e reúne acontecimentos ou contextos abordados na interpretação do outro.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+            "qname": "tntarticulation:HistoricalArticulation",
+            "label": "Historical Articulation"
+          }
+        ]
+      }
+    ],
+    "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"The World’s Greatest Story — Episode 1\" ao abordar o início da guerra e a mobilização militar no capítulo III do documentário. Essa aproximação relaciona a representação britânica do início do conflito a uma retrospectiva mais ampla da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0010",
+        "qname": "rec:cni_0010",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0003",
+        "qname": "rec:cni_0003",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0019",
+    "qname": "rec:cna_0019",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/HistoricalRecapitulation",
+        "qname": "tntarticulation:HistoricalRecapitulation",
+        "label": "Historical Recapitulation",
+        "altLabel": "Recapitulação histórica",
+        "definition": "Articulação entre objetos culturais em que a interpretação de um objeto retoma e reúne acontecimentos ou contextos abordados na interpretação do outro.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+            "qname": "tntarticulation:HistoricalArticulation",
+            "label": "Historical Articulation"
+          }
+        ]
+      }
+    ],
+    "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"Blockade... und U-Boot-Krieg\" ao retomar a guerra marítima e submarina nos capítulos IV e VI do documentário. Essa aproximação situa a narrativa alemã sobre o bloqueio e a guerra submarina em uma retrospectiva mais ampla do conflito, sem pressupor que os filmes adotem a mesma perspectiva ou apresentem os mesmos acontecimentos.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0010",
+        "qname": "rec:cni_0010",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0005",
+        "qname": "rec:cni_0005",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0020",
+    "qname": "rec:cna_0020",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/HistoricalRecapitulation",
+        "qname": "tntarticulation:HistoricalRecapitulation",
+        "label": "Historical Recapitulation",
+        "altLabel": "Recapitulação histórica",
+        "definition": "Articulação entre objetos culturais em que a interpretação de um objeto retoma e reúne acontecimentos ou contextos abordados na interpretação do outro.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/HistoricalArticulation",
+            "qname": "tntarticulation:HistoricalArticulation",
+            "label": "Historical Articulation"
+          }
+        ]
+      }
+    ],
+    "rationale": "A interpretação de \"the FIRST WORLD WAR\" estabelece uma recapitulação histórica em relação a \"WITH OUR BOYS IN FRANCE\" ao abordar a entrada e a expansão das forças norte-americanas na Europa nos capítulos VI e VII do documentário e os combates de 1918 nos capítulos IX e X da mesma obra. As cenas de retorno dos soldados apresentadas por \"WITH OUR BOYS IN FRANCE\" também se aproximam tematicamente do encerramento da guerra e do estabelecimento da paz no capítulo XI do documentário, embora seu resumo nos metadados não mencione explicitamente esse retorno.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/cni_0010",
+        "qname": "rec:cni_0010",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0009",
+        "qname": "rec:cni_0009",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0037",
+    "qname": "rec:cna_0037",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "title": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedCinematicFormat",
+        "qname": "tntarticulation:SharedCinematicFormat",
+        "label": "Shared Cinematic Format",
+        "altLabel": "Formato cinematográfico compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por compartilharem um formato cinematográfico.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08623/12994",
+        "qname": "ns19:12994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08623/13076",
+        "qname": "ns19:13076",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2532",
+        "qname": "rec:mr_wwi_propaganda_2532",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/211454376"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2585",
+        "qname": "rec:mr_wwi_propaganda_2585",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/209358961"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0038",
+    "qname": "rec:cna_0038",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "title": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "qname": "rec:ocd-ww1-propaganda_2561",
+        "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedCinematicFormat",
+        "qname": "tntarticulation:SharedCinematicFormat",
+        "label": "Shared Cinematic Format",
+        "altLabel": "Formato cinematográfico compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por compartilharem um formato cinematográfico.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08623/12994",
+        "qname": "ns19:12994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08641/1037479000000476499",
+        "qname": "ns49:1037479000000476499",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2532",
+        "qname": "rec:mr_wwi_propaganda_2532",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/211454376"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2561",
+        "qname": "rec:mr_wwi_propaganda_2561",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/168035455"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0039",
+    "qname": "rec:cna_0039",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2561",
+        "qname": "rec:ocd-ww1-propaganda_2561",
+        "title": "INDEPENDENCIA (sic) TXECOSLOVACA, LA"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedCinematicFormat",
+        "qname": "tntarticulation:SharedCinematicFormat",
+        "label": "Shared Cinematic Format",
+        "altLabel": "Formato cinematográfico compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por compartilharem um formato cinematográfico.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" e \"INDEPENDENCIA (sic) TXECOSLOVACA, LA\" compartilham formato cinematográfico por serem cinejornais. A aproximação permite examinar como esse formato registra cerimônias e acontecimentos e participa da construção da memória da Primeira Guerra Mundial em diferentes contextos políticos.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08623/13076",
+        "qname": "ns19:13076",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08641/1037479000000476499",
+        "qname": "ns49:1037479000000476499",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2585",
+        "qname": "rec:mr_wwi_propaganda_2585",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/209358961"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2561",
+        "qname": "rec:mr_wwi_propaganda_2561",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/168035455"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0022",
+    "qname": "rec:cna_0022",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Datorie si sacrificiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3308",
+        "qname": "rec:mr_wwi_propaganda_3308",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/29774"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2663",
+        "qname": "rec:mr_wwi_propaganda_2663",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551385578"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0023",
+    "qname": "rec:cna_0023",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Blockade... und U-Boot-Krieg\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3308",
+        "qname": "rec:mr_wwi_propaganda_3308",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/29774"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0024",
+    "qname": "rec:cna_0024",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3308",
+        "qname": "rec:mr_wwi_propaganda_3308",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/29774"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2664",
+        "qname": "rec:mr_wwi_propaganda_2664",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551392448"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0025",
+    "qname": "rec:cna_0025",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3308",
+        "qname": "rec:mr_wwi_propaganda_3308",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/29774"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3262",
+        "qname": "rec:mr_wwi_propaganda_3262",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/2358"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0026",
+    "qname": "rec:cna_0026",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3308",
+        "qname": "rec:ocd-ww1-propaganda_3308",
+        "title": "the WORLD'S GREATEST STORY - EPISODE 1 [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"The World’s Greatest Story — Episode 1\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_420_01_2",
+        "qname": "ns1:IWM_420_01_2",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3308",
+        "qname": "rec:mr_wwi_propaganda_3308",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/29774"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3348",
+        "qname": "rec:mr_wwi_propaganda_3348",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/r/1391"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0027",
+    "qname": "rec:cna_0027",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"Blockade... und U-Boot-Krieg\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2663",
+        "qname": "rec:mr_wwi_propaganda_2663",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551385578"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0028",
+    "qname": "rec:cna_0028",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2663",
+        "qname": "rec:mr_wwi_propaganda_2663",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551385578"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2664",
+        "qname": "rec:mr_wwi_propaganda_2664",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551392448"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0029",
+    "qname": "rec:cna_0029",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2663",
+        "qname": "rec:mr_wwi_propaganda_2663",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551385578"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3262",
+        "qname": "rec:mr_wwi_propaganda_3262",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/2358"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0030",
+    "qname": "rec:cna_0030",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2663",
+        "qname": "rec:ocd-ww1-propaganda_2663",
+        "title": "Datorie si sacrificiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Datorie si sacrificiu\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275131",
+        "qname": "ns12:1037479000000275131",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2663",
+        "qname": "rec:mr_wwi_propaganda_2663",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551385578"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3348",
+        "qname": "rec:mr_wwi_propaganda_3348",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/r/1391"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0031",
+    "qname": "rec:cna_0031",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"Ecaterina Teodoroiu\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2664",
+        "qname": "rec:mr_wwi_propaganda_2664",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551392448"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0032",
+    "qname": "rec:cna_0032",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3262",
+        "qname": "rec:mr_wwi_propaganda_3262",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/2358"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0033",
+    "qname": "rec:cna_0033",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Blockade... und U-Boot-Krieg\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08614/cat7994",
+        "qname": "ns14:cat7994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3348",
+        "qname": "rec:mr_wwi_propaganda_3348",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/r/1391"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0034",
+    "qname": "rec:cna_0034",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Ecaterina Teodoroiu\" e \"WITH OUR BOYS IN FRANCE\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2664",
+        "qname": "rec:mr_wwi_propaganda_2664",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551392448"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3262",
+        "qname": "rec:mr_wwi_propaganda_3262",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/2358"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0035",
+    "qname": "rec:cna_0035",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2664",
+        "qname": "rec:ocd-ww1-propaganda_2664",
+        "title": "Ecaterina Teodoroiu"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"Ecaterina Teodoroiu\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08630/1037479000000275144",
+        "qname": "ns12:1037479000000275144",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2664",
+        "qname": "rec:mr_wwi_propaganda_2664",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://vimeo.com/551392448"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3348",
+        "qname": "rec:mr_wwi_propaganda_3348",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/r/1391"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0036",
+    "qname": "rec:cna_0036",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3262",
+        "qname": "rec:ocd-ww1-propaganda_3262",
+        "title": "WITH OUR BOYS IN FRANCE [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3348",
+        "qname": "rec:ocd-ww1-propaganda_3348",
+        "title": "the FIRST WORLD WAR [Main]"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedContentRepresentation",
+        "qname": "tntarticulation:SharedContentRepresentation",
+        "label": "Shared Content Representation",
+        "altLabel": "Representação de conteúdo compartilhado",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona pelo emprego de uma forma comum de representar seus conteúdos.",
+        "broader": []
+      }
+    ],
+    "rationale": "As interpretações de \"WITH OUR BOYS IN FRANCE\" e \"the FIRST WORLD WAR\" compartilham uma forma de representação de conteúdo ao evidenciarem a combinação de imagens documentais com cenas encenadas ou dramatizadas. A aproximação permite examinar como essa combinação participa da construção cinematográfica da memória da Primeira Guerra Mundial, sem pressupor que os filmes utilizem as mesmas imagens ou adotem a mesma perspectiva.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_1079",
+        "qname": "ns1:IWM_1079",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08622/IWM_484",
+        "qname": "ns1:IWM_484",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3262",
+        "qname": "rec:mr_wwi_propaganda_3262",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/2358"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3348",
+        "qname": "rec:mr_wwi_propaganda_3348",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/r/1391"
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0014",
+    "qname": "rec:cna_0014",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2532",
+        "qname": "rec:ocd-ww1-propaganda_2532",
+        "title": "Inhuldiging van standbeeld gn. Jacques"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2585",
+        "qname": "rec:ocd-ww1-propaganda_2585",
+        "title": "PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedLocation",
+        "qname": "tntarticulation:SharedLocation",
+        "label": "Shared Location",
+        "altLabel": "Localização compartilhada",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por seus vínculos com um lugar ou espaço geográfico comum.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+            "qname": "tntarticulation:ContextualComplementation",
+            "label": "Contextual Complementation"
+          }
+        ]
+      }
+    ],
+    "rationale": "As interpretações de \"Inhuldiging van standbeeld gn. Jacques\" e \"PATHÉ JOURNAL - 1932 - DIXMUDE - DIKSMUIDEN\" compartilham localização por abordarem cerimônias realizadas em Diksmuide, na Bélgica. A aproximação situa no mesmo espaço urbano a inauguração do monumento a Jacques de Dixmude e a Peregrinação do Yser, permitindo relacionar os lugares de memória apresentados pelos dois filmes.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://www.europeana.eu/item/08623/12994",
+        "qname": "ns19:12994",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://www.europeana.eu/item/08623/13076",
+        "qname": "ns19:13076",
+        "type": [
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  },
+  {
+    "iri": "https://example.org/tnt/resource/cna_0011",
+    "qname": "rec:cna_0011",
+    "sourceObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_3387",
+        "qname": "rec:ocd-ww1-propaganda_3387",
+        "title": "LEST WE FORGET [Main]"
+      }
+    ],
+    "targetObject": [
+      {
+        "iri": "https://example.org/tnt/resource/ocd-ww1-propaganda_2524",
+        "qname": "rec:ocd-ww1-propaganda_2524",
+        "title": "Blockade... und U-Boot-Krieg"
+      }
+    ],
+    "type": [
+      {
+        "iri": "https://example.org/tnt/articulations/SharedTheme",
+        "qname": "tntarticulation:SharedTheme",
+        "label": "Shared Theme",
+        "altLabel": "Temática compartilhada",
+        "definition": "Articulação entre objetos culturais que a curadoria relaciona por abordarem uma temática comum.",
+        "broader": [
+          {
+            "iri": "https://example.org/tnt/articulations/ContextualComplementation",
+            "qname": "tntarticulation:ContextualComplementation",
+            "label": "Contextual Complementation"
+          }
+        ]
+      }
+    ],
+    "rationale": "As interpretações de \"LEST WE FORGET\" e \"Blockade... und U-Boot-Krieg\" compartilham temática por abordarem a guerra naval e submarina da Primeira Guerra Mundial. Esse contexto comum permite relacionar a rememoração do naufrágio do Lusitania à narrativa sobre o bloqueio e a guerra submarina, sem afirmar que os dois filmes retratem o mesmo acontecimento.",
+    "narrative": "https://example.org/tnt/resource/mn_0001",
+    "attributedTo": [
+      {
+        "iri": "https://example.org/tnt/resource/curador_001",
+        "qname": "rec:curador_001"
+      }
+    ],
+    "created": [
+      {
+        "value": "2026-10-20",
+        "datatype": "http://www.w3.org/2001/XMLSchema#date"
+      }
+    ],
+    "derivedFrom": [
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_3387",
+        "qname": "rec:mr_wwi_propaganda_3387",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://film.iwmcollections.org.uk/record/678"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/mr_wwi_propaganda_2524",
+        "qname": "rec:mr_wwi_propaganda_2524",
+        "type": [
+          "tnt:MediaRealization",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": "https://www.youtube.com/watch?v=VXdIyDbhjTA"
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0001",
+        "qname": "rec:cni_0001",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      },
+      {
+        "iri": "https://example.org/tnt/resource/cni_0005",
+        "qname": "rec:cni_0005",
+        "type": [
+          "tnt:CuratorialNarrativeInterpretation",
+          "prov:Entity"
+        ],
+        "label": null,
+        "mediaURL": null
+      }
+    ]
+  }
+]
